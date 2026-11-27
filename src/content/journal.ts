@@ -9,6 +9,13 @@ export type JournalEntry = {
 
 export const journal: JournalEntry[] = [
   {
+    date: '2026-11-26',
+    product: 'Corres',
+    title: 'The whole display on iPhone Duo, and faster clearing out',
+    body:
+      'On iPhone Duo, Corres now uses the whole display however you hold it. Closed, the tabs and cards carry on under the side bar, so the clock and the buttons float over your mail instead of standing beside it. Open like a book, the list fills one page and the email the other, and the two meet at the fold. Held upright, the list or the email has the whole display to itself. Folding, unfolding and turning keep the email you had open. Clearing out mail is faster too: tap a sender\u2019s picture to start selecting, or on the Mac tick emails with the circle that appears under the pointer, then delete them all at once. Select can also pick everything read, unread or from one sender.',
+  },
+  {
     date: '2026-11-19',
     product: 'Artha',
     title: 'Bills opened up, and every purchase on your own day',
