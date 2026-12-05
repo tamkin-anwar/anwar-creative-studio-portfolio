@@ -9,6 +9,13 @@ export type JournalEntry = {
 
 export const journal: JournalEntry[] = [
   {
+    date: '2026-12-06',
+    product: 'Corres',
+    title: 'Corres can be your default mail app',
+    body:
+      'Apple has approved Corres as a default mail app on iPhone and iPad. Once you choose it in Settings, under Apps, Default Apps, Email, tapping an email address or an email link anywhere opens a new email in Corres, already addressed. Corres\u2019s own Settings has a Default Mail App row that takes you there. It is in the TestFlight beta now, and the Mac has always let you choose Corres in Mail\u2019s settings.',
+  },
+  {
     date: '2026-11-26',
     product: 'Corres',
     title: 'The whole display on iPhone Duo, and faster clearing out',
