@@ -10,6 +10,13 @@ export type JournalEntry = {
 export const journal: JournalEntry[] = [
   {
     date: '2026-12-06',
+    product: 'Artha',
+    title: 'Borrowed money isn\u2019t income',
+    body:
+      'A loan paid into your account used to count as income in Artha, which made income, what you kept and the forecast read far higher than real life. Now a deposit your bank calls a loan is saved as borrowed, and one that looks like a loan, or is far bigger than what usually comes in, asks \u201cIs this income?\u201d once: yes, borrowed, or your own money. The forecast and \u201cyou usually spend\u201d go by a typical month, so one unusual month no longer skews them. On phones, Cash flow\u2019s chart now runs edge to edge. On the website now, and in the next TestFlight build.',
+  },
+  {
+    date: '2026-12-06',
     product: 'Corres',
     title: 'Corres can be your default mail app',
     body:
