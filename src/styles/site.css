@@ -133,6 +133,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-
   .foot nav b { margin-bottom: 2px; }
 }
 
+/* the menu on a touch screen: there are no keys to hint at, so the key hints give way to a Close button */
+
+.palette-close { display: none; }
+
+@media (hover: none) and (pointer: coarse) {
+  .palette-keys { display: none; }
+  /* nor is there an arrow-key selection to show: without this the first row reads as already pressed */
+  #palette-results [role="option"][data-selected="true"] { background: transparent !important; }
+  .palette-close { display: inline-flex; align-items: center; min-height: 44px; margin: -8px calc(-1 * var(--space-3)) -8px 0; padding: 0 var(--space-3); font: 500 14px var(--font-body); color: var(--ink); background: none; border: 0; cursor: pointer; }
+}
+
 .foot div { display: flex; flex-direction: column; gap: 4px; }
 
 .legal { margin-top: 40px; font-size: 13px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }

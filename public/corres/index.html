@@ -362,16 +362,46 @@
     .price small { display: block; margin-top: 6px; }
     :root { --page: calc(100% - 32px); }
     .grid { grid-template-columns: 1fr; }
-    .nav { gap: 16px; }
     .providers .wrap { gap: 10px 20px; font-size: 14px; }
     .hero h1 { margin-top: 12px; }
+    /* The bar on a phone, in any language: the button always stays whole.
+       When the bar runs out of room, the link beside the button goes first:
+       it wraps to a second line of the nav, which is clipped away (the clip
+       leaves room for the links' finger-sized padding and the focus ring).
+       Only then does the wordmark go the same way, and the mark stands alone. */
+    .nav { flex: 0 1000 auto; height: 36px; flex-flow: row-reverse wrap; align-content: flex-start; gap: 16px; row-gap: 40px; clip-path: inset(-14px -8px); }
+    .nav .btn { order: -1; }
+    .brand { flex: 0 1 auto; min-width: 28px; height: 28px; flex-wrap: wrap; overflow: hidden; }
+    .brand span { line-height: 28px; }
+    /* two spare pixels that give way first, so the hair's breadth the mark
+       yields while the nav is still shrinking doesn't cost it the wordmark */
+    .brand::after { content: ""; width: 2px; margin-inline-start: -10px; }
+  }
+  /* The narrowest phones (a folded Galaxy Fold is 280 wide, a first iPhone SE 320):
+     a smaller bar button, and a long button below wraps onto two lines instead
+     of pushing the page sideways. */
+  @media (max-width: 359px) {
+    .bar .wrap { gap: 10px; }
+    .btn.small { padding: 0 12px; font-size: 13px; }
+    .btn:not(.small) { white-space: normal; height: auto; min-height: 44px; padding: 10px 20px; line-height: 1.25; text-align: center; }
+    .hero .wrap > * { min-width: 0; }
+    .plan { padding: 24px; }
+  }
+  /* One long word must still fit the line: the headline's second word in Danish
+     and Norwegian at Fold width, and "Free" in Ukrainian and Polish in its card. */
+  @media (max-width: 300px) { .hero h1 { font-size: 40px; } .closing h2 { font-size: 36px; } }
+  @media (max-width: 420px) {
+    .plans { grid-template-columns: minmax(0, 1fr); }
+    .price { font-size: clamp(30px, 11vw, 46px); }
   }
 
-  /* The footer's list of languages: every page links to every other. */
-  .langs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 18px 0 6px; font-size: 13px; }
-  .langs a { color: var(--sec); text-decoration: none; padding: 6px 0; }
+  /* The footer's list of languages: every page links to every other. Each row
+     keeps its own height: the footer's other links pull their margins in to
+     widen the tap area, and here that would lay one row's links over the next. */
+  .langs { display: flex; flex-wrap: wrap; gap: 0 14px; margin: 18px 0 6px; font-size: 13px; }
+  .langs a { color: var(--sec); text-decoration: none; padding: 5px 0; margin: 0; }
   .langs a:hover, .langs a[aria-current] { color: var(--ink); }
-  @media (hover: none) and (pointer: coarse) { .langs a { padding: 10px 0; } }
+  @media (hover: none) and (pointer: coarse) { .langs a { padding: 9px 0; } }
 </style>
 </head>
 <body>

@@ -39,6 +39,7 @@ export function CommandPalette() {
   const [selected, setSelected] = useState(0)
   const inputRef = useRef<HTMLInputElement>(null)
   const dialogRef = useRef<HTMLDivElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
   const lastFocused = useRef<HTMLElement | null>(null)
 
   const results = useMemo(() => {
@@ -86,7 +87,12 @@ export function CommandPalette() {
     if (open) {
       lastFocused.current = document.activeElement as HTMLElement
       setQuery('')
-      const t = setTimeout(() => inputRef.current?.focus(), 10)
+      const t = setTimeout(() => {
+        // on a touch screen, focusing the field would raise the keyboard over half the list,
+        // so the panel takes focus and the field waits to be tapped
+        const touch = window.matchMedia('(hover: none) and (pointer: coarse)').matches
+        ;(touch ? panelRef.current : inputRef.current)?.focus()
+      }, 10)
       return () => clearTimeout(t)
     }
     lastFocused.current?.focus()
@@ -139,7 +145,9 @@ export function CommandPalette() {
               onClick={() => setOpen(false)}
             >
               <div
-                className="w-full max-w-lg overflow-hidden rounded-2xl border"
+                ref={panelRef}
+                tabIndex={-1}
+                className="w-full max-w-lg overflow-hidden rounded-2xl border outline-none"
                 style={{ background: 'var(--bg)', borderColor: 'var(--line-strong)' }}
                 onClick={(e) => e.stopPropagation()}
               >
@@ -155,7 +163,7 @@ export function CommandPalette() {
                   onChange={(e) => setQuery(e.target.value)}
                   onKeyDown={onInputKeyDown}
                   placeholder="Go to a page or product"
-                  className="font-mono w-full bg-transparent outline-none"
+                  className="font-mono w-full bg-transparent text-ellipsis outline-none"
                   style={{
                     padding: 'var(--space-3)',
                     fontSize: 'var(--text-body)',
@@ -233,9 +241,11 @@ export function CommandPalette() {
                     color: 'var(--ink-faint)',
                   }}
                 >
-                  <span>&#8593;&#8595; navigate</span>
-                  <span>&#8629; go</span>
-                  <span>esc close</span>
+                  <span className="palette-keys">&#8593;&#8595; navigate</span>
+                  <span className="palette-keys">&#8629; go</span>
+                  <span className="palette-keys">esc close</span>
+                  {/* touch screens have no keys to hint at: there the hints give way to this button (site.css) */}
+                  <button type="button" className="palette-close" onClick={() => setOpen(false)}>Close</button>
                 </div>
               </div>
             </div>,

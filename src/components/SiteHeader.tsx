@@ -24,7 +24,8 @@ export function SiteHeader() {
               {item.label}
             </a>
           ))}
-          <button type="button" onClick={openCommandPalette} className="site-menu" aria-label="Open the menu" aria-haspopup="dialog">
+          {/* Safari doesn't focus a button it is tapped on; focusing it here is what lets focus come back to it when the menu closes */}
+          <button type="button" onClick={(e) => { e.currentTarget.focus(); openCommandPalette() }} className="site-menu" aria-label="Open the menu" aria-haspopup="dialog">
             Menu
           </button>
         </nav>
