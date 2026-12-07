@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# what the device sweep writes: results and screenshots
+scripts/sweep/out
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

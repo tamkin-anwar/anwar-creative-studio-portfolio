@@ -15,6 +15,15 @@ npm run lint
 
 React 19, TypeScript, Vite and Tailwind CSS v4. Every page is prerendered to HTML at build time (`src/entry-server.tsx`, `scripts/prerender.mjs`), then React hydrates it. Fonts are self-hosted. GitHub Actions deploys `dist/` to GitHub Pages when main is updated, on the custom domain anwarcreativestudio.com (set in the repo's Pages settings, DNS at Namecheap).
 
+## Testing on every screen
+
+```sh
+npm run sweep -- local
+npm run sweep
+```
+
+The first builds this checkout and tests it; the second tests the live sites. Both go through every page of anwarcreativestudio.com and corres.app, in all its languages, from a folded phone to a large desktop, in the Chrome and Safari engines. What each check does, and what the checks can't do, is in `scripts/sweep/README.md`.
+
 ## Where things live
 
 - `src/components/sections/`: the homepage, from the hero to the footer.
