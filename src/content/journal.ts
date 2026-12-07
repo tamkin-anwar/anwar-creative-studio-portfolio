@@ -9,6 +9,13 @@ export type JournalEntry = {
 
 export const journal: JournalEntry[] = [
   {
+    date: '2026-12-07',
+    product: 'Artha',
+    title: 'Every number is real',
+    body:
+      'We ran an awkward account through every screen of Artha, a loan and its repayments, a work reimbursement, an insurance payout, a car sold, pay advances and money lent to a friend, and fixed what read wrong. Paying back a loan and lending money now come off Safe to spend, and money you borrowed pays only for what went past your budget, so a month no longer reads thousands over or too generous. A reimbursement or an insurance payout asks whether it paid you back for a purchase instead of counting as income. Pay advances from apps like Earnin read as borrowing, a big one-off deposit is asked about sooner, and money you lent can sit in Wealth as owed to you. On the website now, and in the next TestFlight build.',
+  },
+  {
     date: '2026-12-06',
     product: 'Artha',
     title: 'Loans on Cash flow and in Wealth',
