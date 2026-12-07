@@ -11,6 +11,13 @@ export const journal: JournalEntry[] = [
   {
     date: '2026-12-06',
     product: 'Artha',
+    title: 'Loans on Cash flow and in Wealth',
+    body:
+      'When you spend more than came in, Artha\u2019s Cash flow chart now shows how much of it was borrowed money, as its own band, and only for the part your income didn\u2019t cover. Loans you repaid and money you lent have their own bands too, instead of counting as kept. A loan\u2019s own page can add what you owe to Wealth, so your net worth counts it, and from there open your debt plan already filled in. Repayments bring the balance down on their own. On the website now, and in TestFlight build 36 for iPhone, iPad and Mac.',
+  },
+  {
+    date: '2026-12-06',
+    product: 'Artha',
     title: 'Borrowed money isn\u2019t income',
     body:
       'A loan paid into your account used to count as income in Artha, which made income, what you kept and the forecast read far higher than real life. Now a deposit your bank calls a loan is saved as borrowed, and one that looks like a loan, or is far bigger than what usually comes in, asks \u201cIs this income?\u201d once: yes, borrowed, or your own money. The forecast and \u201cyou usually spend\u201d go by a typical month, so one unusual month no longer skews them. On phones, Cash flow\u2019s chart now runs edge to edge. On the website now, and in the next TestFlight build.',
