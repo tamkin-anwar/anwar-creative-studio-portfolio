@@ -130,6 +130,10 @@ for (const [engineName, engine] of engines) {
       try {
         const response = await page.goto(url, { waitUntil: 'load', timeout: 45000 })
         rec.status = response ? response.status() : 0
+        // a page that forwards (/now/, /tether/join.html) is checked where it lands, so let the move finish first;
+        // looking at it mid-move fails with "Execution context was destroyed"
+        const forwarding = await page.evaluate(() => !!document.querySelector('meta[http-equiv="refresh" i]')).catch(() => true)
+        if (forwarding) await page.waitForURL((u) => u.href !== url, { timeout: 10000, waitUntil: 'load' }).catch(() => {})
         await page.waitForTimeout(350)
         if (!page.url().startsWith(ACS) && !page.url().startsWith(COR)) {
           // a page that only forwards to another site (/tether/join.html): that site isn't ours to test
