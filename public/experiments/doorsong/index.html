@@ -182,6 +182,9 @@
     transition: transform 0.15s var(--spring), background 0.2s ease, color 0.2s ease, border-color 0.6s ease;
     flex-shrink: 0;
   }
+  /* each control is at least 44px to a finger, however small it looks */
+  .nav-arrow { position: relative; }
+  .nav-arrow::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; }
   .nav-arrow:hover { background: var(--glass-bg-strong); }
   .nav-arrow:active { transform: scale(0.90); }
   .nav-arrow:focus-visible { outline: 2px solid var(--accent-a); outline-offset: 2px; }
@@ -229,6 +232,7 @@
     transition: color 0.25s ease, transform 0.15s var(--spring);
     white-space: nowrap;
   }
+  .door-tab::after { content: ""; position: absolute; inset: -7px 0; }
   .door-tab[aria-selected="true"] { color: var(--ink); }
   .door-tab:not([aria-selected="true"]):hover { color: var(--ink); }
   .door-tab:active { transform: scale(0.95); }
@@ -445,6 +449,8 @@
     cursor: pointer;
     transition: transform 0.15s var(--spring), background 0.2s ease, color 0.2s ease, border-color 0.6s ease;
   }
+  button.sound-toggle { position: relative; }
+  button.sound-toggle::after { content: ""; position: absolute; inset: -4px 0; }
   button.sound-toggle svg { width: 16px; height: 16px; flex-shrink: 0; }
   button.sound-toggle:hover { background: var(--glass-bg-strong); }
   button.sound-toggle:active { transform: scale(0.96); }

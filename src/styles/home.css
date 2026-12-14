@@ -828,7 +828,8 @@
 .jdot { all: unset; box-sizing: border-box; cursor: pointer; grid-row: span 2; align-self: start; width: calc(20 * var(--pt)); height: calc(20 * var(--pt)); margin-top: calc(1 * var(--pt)); border-radius: 50%; box-shadow: inset 0 0 0 calc(1.8 * var(--pt)) var(--j-mark); display: grid; place-items: center; position: relative; }
 
 /* a bigger tap area than the circle itself */
-.jdot::after { content: ""; position: absolute; inset: -12px; border-radius: 50%; }
+/* a 44px target around the circle at any phone size */
+.jdot::after { content: ""; position: absolute; inset: calc(-22px + 10 * var(--pt)); border-radius: 50%; }
 
 .jdot i { width: calc(7 * var(--pt)); height: calc(7 * var(--pt)); border-radius: 50%; background: var(--j-mark); transition: width .32s cubic-bezier(.2, .8, .2, 1), height .32s cubic-bezier(.2, .8, .2, 1); }
 

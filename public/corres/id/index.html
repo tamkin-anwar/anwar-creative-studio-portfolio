@@ -138,7 +138,9 @@
   .nav { display: flex; align-items: center; gap: 26px; font-size: 14.5px; color: var(--sec); }
   .nav a { text-decoration: none; }
   /* A finger-sized target on phones, without moving the bar's layout. */
-  :where(.nav a:not(.btn)) { display: inline-block; padding: 12px 8px; margin: -12px -8px; }
+  :where(.nav a:not(.btn)) { display: inline-block; padding: 12px 8px; margin: -12px -8px; position: relative; }
+  /* two more invisible pixels each side, so a one-word link like মূল্য is still finger-sized */
+  :where(.nav a:not(.btn))::after { content: ""; position: absolute; inset: 0 -2px; }
   .nav a:hover { color: var(--ink); }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 22px; border-radius: 999px;
          font: 600 15px/1 var(--sans); text-decoration: none; transition: transform .2s ease, background .2s ease; white-space: nowrap; }
@@ -296,7 +298,7 @@
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 32px; }
   footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
   footer a { text-decoration: none; color: var(--sec); }
-  footer nav a, footer .mail a { display: inline-block; padding: 12px 6px; margin: -12px -6px; }
+  footer nav a, footer .mail a { display: inline-block; padding: 12px 8px; margin: -12px -8px; }
   footer a:hover { color: var(--ink); }
   footer .from a { font-family: var(--serif); font-size: 17px; letter-spacing: -.01em; color: var(--ink); }
   footer .from .pt { display: inline-block; width: .11em; height: .11em; border-radius: 50%; background: #e2ac5f; margin-left: .03em; }

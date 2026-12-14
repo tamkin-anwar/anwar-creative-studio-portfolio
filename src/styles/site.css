@@ -88,6 +88,8 @@
 .brand-tile.square .sym { width: 56px; height: auto; color: #1a1916; }
 
 .brand-files { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+/* finger-sized: the padding fills half the gap on each side, so nothing moves */
+.brand-files a { padding: 8px 10px; margin: -8px -10px; }
 
 a { color: inherit; text-decoration: none; }
 
