@@ -4,6 +4,7 @@ import { SiteHeader } from './components/SiteHeader'
 import { Hero } from './components/sections/Hero'
 import { ArthaSection } from './components/sections/ArthaSection'
 import { CorresSection } from './components/sections/CorresSection'
+import { JotfieldSection } from './components/sections/JotfieldSection'
 import { MoreProducts } from './components/sections/MoreProducts'
 import { Recently } from './components/sections/Recently'
 import { Principles } from './components/sections/Principles'
@@ -36,6 +37,7 @@ function App() {
         <Hero />
         <ArthaSection />
         <CorresSection />
+        <JotfieldSection />
         <MoreProducts />
         <Recently />
         <Principles />

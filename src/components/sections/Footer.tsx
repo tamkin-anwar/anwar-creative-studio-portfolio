@@ -10,6 +10,7 @@ const columns = [
     items: [
       { label: 'Artha', href: links.artha },
       { label: 'Corres', href: links.corres },
+      { label: 'Jotfield', href: `${BASE}#jotfield` },
       { label: 'Tether', href: links.tether },
       { label: 'Experiments', href: `${BASE}experiments/` },
     ],

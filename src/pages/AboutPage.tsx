@@ -33,6 +33,12 @@ export function AboutPage() {
         </p>
 
         <p>
+          Next is <strong>Jotfield</strong>, a notes app that reads your notes on your device for what&rsquo;s
+          still open: something you said you&rsquo;d do, a question you haven&rsquo;t answered, someone you&rsquo;re
+          waiting on. It&rsquo;s coming soon to iPhone, iPad, Mac and Apple Watch.{' '}
+          <a href={`${import.meta.env.BASE_URL}#jotfield`}>A first look</a>
+        </p>
+        <p>
           We also make <strong>Tether</strong>, a Chrome extension for watching shows and movies in sync with
           someone far away.{' '}
           <a href={links.tether} target="_blank" rel="noreferrer">Chrome Web Store</a>

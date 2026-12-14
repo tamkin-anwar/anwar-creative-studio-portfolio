@@ -16,6 +16,7 @@ type Item = {
 const ITEMS: Item[] = [
   { group: 'Products', label: 'Artha', description: 'Know what’s safe to spend. On the web, and in beta on iPhone, iPad, Mac and Apple Watch.', href: links.artha, external: true },
   { group: 'Products', label: 'Corres', description: 'Email, considered. In beta on iPhone, iPad, Mac and Apple Watch.', href: links.corres, external: true },
+  { group: 'Products', label: 'Jotfield', description: 'Notes that know what’s still open. Coming soon to iPhone, iPad, Mac and Apple Watch.', href: `${BASE}#jotfield` },
   { group: 'Products', label: 'Tether', description: 'Watch shows and movies in sync with someone far away. A Chrome extension.', href: links.tether, external: true },
   { group: 'Products', label: 'Experiments', description: 'Small pieces made to try out an idea, like Doorsong', href: `${BASE}experiments/` },
   { group: 'Company', label: 'Home', href: BASE },
@@ -28,6 +29,7 @@ const ITEMS: Item[] = [
   { group: 'Company', label: 'Terms', href: `${BASE}terms/` },
   { group: 'Jump to', label: 'Artha, the tour', description: 'Artha on the iPhone', href: `${BASE}#artha` },
   { group: 'Jump to', label: 'Corres, the tour', description: 'Corres on the Mac', href: `${BASE}#corres` },
+  { group: 'Jump to', label: 'Jotfield, a first look', description: 'Jotfield on the iPhone', href: `${BASE}#jotfield` },
   { group: 'Jump to', label: 'Latest news', href: `${BASE}#recently` },
   { group: 'Jump to', label: 'Our commitments', href: `${BASE}#principles` },
   { group: 'Elsewhere', label: 'Email us', description: links.email, href: `mailto:${links.email}` },

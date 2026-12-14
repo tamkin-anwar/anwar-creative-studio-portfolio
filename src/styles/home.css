@@ -770,3 +770,98 @@
   .desk { background: radial-gradient(120% 90% at 20% 110%, #5a3524 0%, transparent 55%), radial-gradient(90% 80% at 85% 0%, #23345c 0%, transparent 60%), linear-gradient(160deg, #1b1a26 0%, #1a2238 45%, #2b1d1c 100%); }
   .menubar { color: #f2f2f2; background: rgba(20, 20, 24, .35); }
 }
+
+/* Jotfield: coming soon, in its own section below the flagships */
+
+.soon { display: inline-block; margin: -6px 0 18px; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 500; letter-spacing: .01em; color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line-strong); }
+
+.soon-meta { margin: 22px 0 0; font-size: 14px; color: var(--ink-3); }
+
+.jdemo { margin-top: 56px; }
+
+.jpoints { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 22px; max-width: 30rem; counter-reset: jp; }
+
+.jpoints li { display: flex; flex-direction: column; gap: 6px; padding-left: 26px; position: relative; }
+
+.jpoints li::before { content: ""; position: absolute; left: 0; top: .42em; width: 11px; height: 11px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--j-mark); background: radial-gradient(circle, var(--j-mark) 0 2.5px, transparent 3px); }
+
+.jpoints b { font-weight: 500; font-size: 15px; color: var(--ink); }
+
+.jpoints span { font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
+
+.jtry { margin: 26px 0 0; font-size: 13.5px; color: var(--ink-3); }
+
+/* the phone */
+
+.jscreen { position: absolute; inset: 0; background: var(--j-ground); color: var(--j-ink); font-family: var(--font-app); --sbar-ink: var(--j-ink); --home-ink: var(--j-ink); display: flex; flex-direction: column; }
+
+.jscreen .sbar { background: var(--j-surface); }
+
+.jnav { flex: none; height: calc(48 * var(--pt)); margin-top: calc(54 * var(--pt)); display: grid; place-items: center; position: relative; background: var(--j-surface); box-shadow: 0 1px 0 var(--j-line); }
+
+.jnav b { font-weight: 600; font-size: calc(17 * var(--pt)); letter-spacing: -0.01em; }
+
+.jmore { position: absolute; right: calc(16 * var(--pt)); top: 50%; transform: translateY(-50%); width: calc(34 * var(--pt)); height: calc(34 * var(--pt)); border-radius: 50%; display: flex; align-items: center; justify-content: center; gap: calc(3 * var(--pt)); box-shadow: 0 0 0 1px var(--j-line); background: var(--j-ground); }
+
+.jmore i { width: calc(4 * var(--pt)); height: calc(4 * var(--pt)); border-radius: 50%; background: var(--j-mark); }
+
+.jbody { flex: 1; min-height: 0; overflow: hidden; padding: calc(12 * var(--pt)) calc(20 * var(--pt)) 0; }
+
+.jdate, .jgroup, .jwhen { font-family: ui-monospace, 'SF Mono', Menlo, var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+
+.jdate { font-size: calc(10.5 * var(--pt)); color: var(--j-sec); }
+
+.jcount { font-family: var(--font-app-serif); font-weight: 700; font-size: calc(30 * var(--pt)); line-height: 1.1; letter-spacing: -0.01em; margin: calc(4 * var(--pt)) 0 calc(10 * var(--pt)); }
+
+.jchips { display: flex; gap: calc(7 * var(--pt)); padding: calc(8 * var(--pt)) 0; border-block: 1px solid var(--j-line); }
+
+.jchips span { font-family: var(--font-app-serif); font-size: calc(13 * var(--pt)); padding: calc(4 * var(--pt)) calc(11 * var(--pt)); border-radius: 999px; box-shadow: inset 0 0 0 1px var(--j-line); }
+
+.jchips small { font-family: ui-monospace, 'SF Mono', Menlo, var(--font-mono); font-size: calc(10 * var(--pt)); color: var(--j-ter); margin-left: calc(2 * var(--pt)); }
+
+.jgroup { font-size: calc(10 * var(--pt)); color: var(--j-sec); padding: calc(16 * var(--pt)) 0 calc(6 * var(--pt)); border-bottom: 1px solid var(--j-line); }
+
+.jrow { display: grid; grid-template-columns: calc(30 * var(--pt)) minmax(0, 1fr); column-gap: calc(4 * var(--pt)); padding: calc(10 * var(--pt)) 0; border-bottom: 1px solid var(--j-line); max-height: calc(120 * var(--pt)); overflow: hidden; transition: opacity .28s ease .44s, max-height .3s ease .46s, padding .3s ease .46s; }
+
+.jrow.leaving { opacity: 0; max-height: 0; padding-block: 0; border-bottom-color: transparent; }
+
+.jdot { all: unset; box-sizing: border-box; cursor: pointer; grid-row: span 2; align-self: start; width: calc(20 * var(--pt)); height: calc(20 * var(--pt)); margin-top: calc(1 * var(--pt)); border-radius: 50%; box-shadow: inset 0 0 0 calc(1.8 * var(--pt)) var(--j-mark); display: grid; place-items: center; position: relative; }
+
+/* a bigger tap area than the circle itself */
+.jdot::after { content: ""; position: absolute; inset: -12px; border-radius: 50%; }
+
+.jdot i { width: calc(7 * var(--pt)); height: calc(7 * var(--pt)); border-radius: 50%; background: var(--j-mark); transition: width .32s cubic-bezier(.2, .8, .2, 1), height .32s cubic-bezier(.2, .8, .2, 1); }
+
+.leaving .jdot i { width: 100%; height: 100%; }
+
+.jdot:focus-visible { outline: 2px solid var(--j-mark); outline-offset: 3px; }
+
+.jtext { font-family: var(--font-app-serif); font-size: calc(15.5 * var(--pt)); line-height: 1.25; }
+
+.jwhy { display: flex; justify-content: space-between; gap: calc(8 * var(--pt)); margin-top: calc(4 * var(--pt)); font-size: calc(11.5 * var(--pt)); color: var(--j-sec); }
+
+.jwhy > span:first-child { min-width: 0; }
+
+.jwhen { flex: none; font-size: calc(10 * var(--pt)); padding-top: calc(1 * var(--pt)); }
+
+.jempty { padding: calc(18 * var(--pt)) 0; font-family: var(--font-app-serif); font-size: calc(15 * var(--pt)); color: var(--j-sec); }
+
+.jempty p { margin: 0 0 calc(10 * var(--pt)); }
+
+.jempty button { all: unset; cursor: pointer; font-family: var(--font-app); font-weight: 600; font-size: calc(14 * var(--pt)); color: var(--j-mark); padding: calc(6 * var(--pt)) 0; }
+
+.jempty button:focus-visible { outline: 2px solid var(--j-mark); outline-offset: 3px; border-radius: 4px; }
+
+.jsearch { position: absolute; z-index: 10; left: calc(16 * var(--pt)); right: calc(16 * var(--pt)); bottom: calc(30 * var(--pt)); display: flex; align-items: center; gap: calc(10 * var(--pt)); }
+
+.jsearch > span { flex: 1; height: calc(46 * var(--pt)); border-radius: 999px; display: flex; align-items: center; gap: calc(8 * var(--pt)); padding: 0 calc(16 * var(--pt)); font-size: calc(15 * var(--pt)); color: var(--j-ter); background: color-mix(in srgb, var(--j-surface) 86%, transparent); backdrop-filter: blur(18px); box-shadow: 0 0 0 .5px var(--j-line), 0 calc(8 * var(--pt)) calc(24 * var(--pt)) rgba(0,0,0,.1); }
+
+.jsearch svg { width: calc(18 * var(--pt)); height: calc(18 * var(--pt)); flex: none; }
+
+.jsearch > i { flex: none; width: calc(46 * var(--pt)); height: calc(46 * var(--pt)); border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--j-mark); box-shadow: 0 calc(6 * var(--pt)) calc(18 * var(--pt)) -6px var(--j-mark); }
+
+@media (prefers-reduced-motion: reduce) { .jrow, .jdot i { transition: none; } }
+
+.jnote { font-weight: 600; font-size: calc(13 * var(--pt)); color: var(--j-sec); padding: calc(12 * var(--pt)) 0 calc(2 * var(--pt)); }
+
+.jnote small { font-family: ui-monospace, 'SF Mono', Menlo, var(--font-mono); font-weight: 400; font-size: calc(10.5 * var(--pt)); margin-left: calc(3 * var(--pt)); }

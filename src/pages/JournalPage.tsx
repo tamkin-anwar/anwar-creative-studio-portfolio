@@ -24,9 +24,13 @@ export function JournalPage() {
               <p>{entry.body}</p>
               {entry.link ? (
                 <p>
-                  <a href={entry.link.href} target="_blank" rel="noreferrer">
-                    {entry.link.label} ↗
-                  </a>
+                  {entry.link.href.startsWith('/') ? (
+                    <a href={`${import.meta.env.BASE_URL}${entry.link.href.slice(1)}`}>{entry.link.label} →</a>
+                  ) : (
+                    <a href={entry.link.href} target="_blank" rel="noreferrer">
+                      {entry.link.label} ↗
+                    </a>
+                  )}
                 </p>
               ) : null}
             </li>

@@ -3,11 +3,19 @@ export type JournalEntry = {
   date: string // ISO, for <time>
   title: string
   body: string
-  product?: 'Corres' | 'Artha' | 'Studio'
+  product?: 'Corres' | 'Artha' | 'Jotfield' | 'Studio'
   link?: { label: string; href: string }
 }
 
 export const journal: JournalEntry[] = [
+  {
+    date: '2026-12-14',
+    product: 'Jotfield',
+    title: 'A first look at Jotfield',
+    body:
+      'Our next app is Jotfield, a notes app that opens on what’s still open. It reads your notes on your device for the lines you meant to come back to, like something you said you’d do, a question you haven’t answered or someone you’re waiting on, and lists them in your own words with the reason each one is there. There’s no cloud AI, and sync is end-to-end encrypted. It’s coming soon to iPhone, iPad, Mac and Apple Watch.',
+    link: { label: 'A first look', href: '/#jotfield' },
+  },
   {
     date: '2026-12-07',
     product: 'Artha',
@@ -16,11 +24,18 @@ export const journal: JournalEntry[] = [
       'We ran an awkward account through every screen of Artha, a loan and its repayments, a work reimbursement, an insurance payout, a car sold, pay advances and money lent to a friend, and fixed what read wrong. Paying back a loan and lending money now come off Safe to spend, and money you borrowed pays only for what went past your budget, so a month no longer reads thousands over or too generous. A reimbursement or an insurance payout asks whether it paid you back for a purchase instead of counting as income. Pay advances from apps like Earnin read as borrowing, a big one-off deposit is asked about sooner, and money you lent can sit in Wealth as owed to you. On the website now, and in the next TestFlight build.',
   },
   {
+    date: '2026-12-07',
+    product: 'Corres',
+    title: 'Dates that hold up when you travel',
+    body:
+      'A due date an email gives with no time, like “Due date: October 28”, is now kept as that day wherever you are, in the list, in widgets and on Apple Watch. A time written with its zone, like “5 PM PT”, is read in that zone, and when you change time zones Corres moves its days with you. A due day added to Reminders is an all-day reminder. In the TestFlight beta now.',
+  },
+  {
     date: '2026-12-06',
     product: 'Artha',
     title: 'Loans on Cash flow and in Wealth',
     body:
-      'When you spend more than came in, Artha\u2019s Cash flow chart now shows how much of it was borrowed money, as its own band, and only for the part your income didn\u2019t cover. Loans you repaid and money you lent have their own bands too, instead of counting as kept. A loan\u2019s own page can add what you owe to Wealth, so your net worth counts it, and from there open your debt plan already filled in. Repayments bring the balance down on their own. On the website now, and in TestFlight build 36 for iPhone, iPad and Mac.',
+      'When you spend more than came in, Artha\u2019s Cash flow chart now shows how much of it was borrowed money, as its own band, and only for the part your income didn\u2019t cover. Loans you repaid and money you lent have their own bands too, instead of counting as kept. A loan\u2019s own page can add what you owe to Wealth, so your net worth counts it, and from there open your debt plan already filled in. Repayments bring the balance down on their own. On the website now, and in the next TestFlight build.',
   },
   {
     date: '2026-12-06',
@@ -32,9 +47,23 @@ export const journal: JournalEntry[] = [
   {
     date: '2026-12-06',
     product: 'Corres',
+    title: 'Snoozed in Gmail or Outlook, snoozed in Corres',
+    body:
+      'Mail you snoozed in Gmail or Outlook now shows as snoozed in Corres too. It stays out of the inbox, Needs You and Waiting, and is listed under Snoozed with where it was snoozed, until the service brings it back. Unsnooze moves it to the Inbox, and snoozing it again in Corres lets you pick the time. In the TestFlight beta now.',
+  },
+  {
+    date: '2026-12-06',
+    product: 'Corres',
     title: 'Corres can be your default mail app',
     body:
       'Apple has approved Corres as a default mail app on iPhone and iPad. Once you choose it in Settings, under Apps, Default Apps, Email, tapping an email address or an email link anywhere opens a new email in Corres, already addressed. Corres\u2019s own Settings has a Default Mail App row that takes you there. It is in the TestFlight beta now, and the Mac has always let you choose Corres in Mail\u2019s settings.',
+  },
+  {
+    date: '2026-11-26',
+    product: 'Artha',
+    title: 'Artha on iPhone Duo',
+    body:
+      'On iPhone Duo, Artha now keeps its tabs and the Add button in every pose. Open, Today, Plan and Wealth show two columns that meet at the fold, and cards run to the edge of the display under the side bar while every figure stays clear of it. In the TestFlight beta now.',
   },
   {
     date: '2026-11-26',
@@ -69,28 +98,28 @@ export const journal: JournalEntry[] = [
     product: 'Artha',
     title: 'Meet Artha AI',
     body:
-      'Artha’s assistant has a name now, Artha AI, and it opens with questions from your own month instead of the same four for everyone: a category you’re spending more on than last month, a bill that’s due soon, a goal you’re saving for or the trip you’re on. Nothing is sent until you tap one, and it still runs on Anthropic’s Claude and asks before it saves anything. Repayments can be typed in one line too, like “rahim paid me 300”, Activity can be filtered by category, and the screens got calmer: one switch per report, category icons instead of initials, and plainer words throughout. On the website now, and in the apps’ first update after launch.',
+      'Artha’s assistant has a name now, Artha AI, and it opens with questions from your own month instead of the same four for everyone: a category you’re spending more on than last month, a bill that’s due soon, a goal you’re saving for or the trip you’re on. Nothing is sent until you tap one, and it still runs on Anthropic’s Claude and asks before it saves anything. Repayments can be typed in one line too, like “rahim paid me 300”, Activity can be filtered by category, and the screens got calmer: one switch per report, category icons instead of initials, and plainer words throughout. On the website now, and in the Artha beta on TestFlight.',
   },
   {
     date: '2026-11-17',
     product: 'Artha',
     title: 'Where the money went, at a glance',
     body:
-      'Cash flow in Artha now draws where the month’s money went: from who paid you, into bills, each kind of spending, your goals and what you kept, with every purchase counted once. Tap a band to see the purchases behind it. On iPhone, a trip can sit on the Lock Screen and in the Dynamic Island while it runs, showing what’s left for today, and Siri can now tell you what a category cost this month, what’s due this week and what’s left for a trip, or split a bill so everyone else’s share is owed to you. Today also remembers which number you like to see first. The flow chart is on the website now, and the rest comes in the apps’ first update after launch.',
+      'Cash flow in Artha now draws where the month’s money went: from who paid you, into bills, each kind of spending, your goals and what you kept, with every purchase counted once. Tap a band to see the purchases behind it. On iPhone, a trip can sit on the Lock Screen and in the Dynamic Island while it runs, showing what’s left for today, and Siri can now tell you what a category cost this month, what’s due this week and what’s left for a trip, or split a bill so everyone else’s share is owed to you. Today also remembers which number you like to see first. On the website now, and in the Artha beta on TestFlight.',
   },
   {
     date: '2026-11-16',
     product: 'Artha',
     title: 'Goals that fill themselves',
     body:
-      'A savings goal in Artha can now fill on its own. Point it at the transfers you already make to savings, or at a tag like #lisbon, and every matching transfer counts toward it, however it arrived. Artha offers this once, when it sees the same transfer twice. A trip or an event is a goal with an end date: while it runs, Plan shows what’s left and a daily allowance, and its spending comes out of the trip instead of what’s safe to spend this month. And money lent or borrowed, so common over bKash and Nagad, now has a home: type “lent rahim 5000”, and repayments count down what’s left. On the website now, and in the apps’ first update after launch.',
+      'A savings goal in Artha can now fill on its own. Point it at the transfers you already make to savings, or at a tag like #lisbon, and every matching transfer counts toward it, however it arrived. Artha offers this once, when it sees the same transfer twice. A trip or an event is a goal with an end date: while it runs, Plan shows what’s left and a daily allowance, and its spending comes out of the trip instead of what’s safe to spend this month. And money lent or borrowed, so common over bKash and Nagad, now has a home: type “lent rahim 5000”, and repayments count down what’s left. On the website now, and in the Artha beta on TestFlight.',
   },
   {
     date: '2026-11-16',
     product: 'Artha',
     title: 'Just type it',
     body:
-      'Adding a purchase in Artha is now one line. Type “uber 12.50 yesterday” or “৳1,250 shwapno” and Artha fills in the amount, the day, the shop and the category as you type, in every language it speaks, with Bengali, Hindi and Arabic digits too, and no AI. On Android, where most of our users in South Asia are, the installed website now shows up in the Share menu: share a bank text and it opens ready to check and add. After a break of ten days or more, Today offers one way to catch up and then gets out of the way, and Wealth now says how long your cash would last at your usual spending. On the website now, and in the apps’ first update after launch.',
+      'Adding a purchase in Artha is now one line. Type “uber 12.50 yesterday” or “৳1,250 shwapno” and Artha fills in the amount, the day, the shop and the category as you type, in every language it speaks, with Bengali, Hindi and Arabic digits too, and no AI. On Android, where most of our users in South Asia are, the installed website now shows up in the Share menu: share a bank text and it opens ready to check and add. After a break of ten days or more, Today offers one way to catch up and then gets out of the way, and Wealth now says how long your cash would last at your usual spending. On the website now, and in the Artha beta on TestFlight.',
   },
   {
     date: '2026-11-16',

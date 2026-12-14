@@ -24,6 +24,9 @@
   /* Artha's Daybreak palette, for its live demos */
   --a-ground: #f4f6fa; --a-surface: #ffffff; --a-ink: #0b1020; --a-sec: #586174; --a-accent: #2f5fd0; --a-good: #126b3f;
   --a-line: rgba(11, 16, 32, 0.08); --a-caution: #9a5b00;
+  /* Jotfield's Margin palette (paper and ink, one vermilion mark), for its demo */
+  --j-ground: #f5f2ea; --j-surface: #fcfaf5; --j-ink: #17150f; --j-sec: #5f5a50; --j-ter: #6e685d;
+  --j-line: rgba(23, 21, 15, 0.12); --j-mark: #c23b15;
 
   /* type */
   --font-display: 'Fraunces', ui-serif, Georgia, serif;
@@ -72,6 +75,8 @@
     --c-line: rgba(255, 255, 255, 0.08); --c-accent: #8fb4e8; --c-sel: rgba(143, 180, 232, 0.16); --c-due: #f0a46a;
     --a-ground: #0a0e17; --a-surface: #121826; --a-ink: #f2f4f8; --a-sec: #a3abbd; --a-accent: #6e95ff; --a-good: #3dd68c;
     --a-line: rgba(242, 244, 248, 0.07); --a-caution: #f5b544;
+    --j-ground: #0d0d0c; --j-surface: #171715; --j-ink: #efede6; --j-sec: #a6a297; --j-ter: #8c887e;
+    --j-line: rgba(255, 255, 255, 0.1); --j-mark: #ff7a52;
   }
 }
 

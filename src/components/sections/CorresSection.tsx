@@ -23,7 +23,7 @@ export function CorresSection() {
           <p className="lead">Corres finds the few emails that do, says why, and lets the rest wait. It reads and sorts your mail on your own device, using Apple Intelligence where your device has it, so your mail never goes to us or to an AI company.</p>
         </div>
         <div>
-          <ul className="ticks"><li>Gmail, Outlook, iCloud and any IMAP account in one inbox<Fn n={5} /></li><li>Summaries checked against the email, and replies in your own words</li><li>iPhone, iPad, Mac and Apple Watch, in 29 languages<Fn n={4} /></li></ul>
+          <ul className="ticks"><li>Gmail, Outlook, iCloud and almost any other email in one inbox<Fn n={5} /></li><li>Summaries checked against the email, and replies in your own words</li><li>iPhone, iPad, Mac and Apple Watch, in 29 languages<Fn n={4} /></li></ul>
           <div className="links"><a className="tlink" href={links.corres}>corres.app &rarr;</a><a className="tlink" href={links.corresBeta}>Join the beta &rarr;</a></div>
         </div>
       </div>

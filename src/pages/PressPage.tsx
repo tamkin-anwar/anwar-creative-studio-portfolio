@@ -108,11 +108,24 @@ export function PressPage() {
           <img src={`${BASE}press/corres-mac.jpg`} alt="Corres on Mac, showing Needs You and an invitation with sample mail" width={1400} height={875} loading="lazy" />
         </div>
 
+        <h2>Jotfield</h2>
+        <div className="press-product">
+          <img src={`${BASE}press/jotfield-icon.png`} alt="The Jotfield app icon" width={96} height={96} />
+          <p>
+            <strong>Notes that know what&rsquo;s still open.</strong> Jotfield reads your notes on your device for
+            the lines you meant to come back to, like something you said you&rsquo;d do, a question you haven&rsquo;t
+            answered or someone you&rsquo;re waiting on, and opens on that list, in your own words, with the reason
+            each one is there. There&rsquo;s no cloud AI, and sync is end-to-end encrypted. Coming soon to iPhone,
+            iPhone Duo, iPad, Mac and Apple Watch, in seven languages.{' '}
+            <a href={`${BASE}#jotfield`}>A first look</a>
+          </p>
+        </div>
+
         <h2>In the zip</h2>
         <ul>
           <li>A one-page fact sheet</li>
           <li>The logo and the hanging a, with how to use them</li>
-          <li>Artha and Corres app icons at 1024 &times; 1024</li>
+          <li>Artha, Corres and Jotfield app icons at 1024 &times; 1024</li>
           <li>Artha on iPhone and Mac, made with sample figures</li>
           <li>Corres screenshots on iPhone, iPad and Mac, made with sample mail</li>
         </ul>
