@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { IPhoneBezel } from '../devices/Bezels'
+import { links } from '../../content/links'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -77,7 +78,8 @@ export function JotfieldSection() {
         </div>
         <div>
           <ul className="ticks"><li>Read on your device, with no cloud AI, and synced end-to-end encrypted</li><li>Checklists, links between notes, photos, and recordings written out as you speak</li><li>iPhone, iPhone Duo, iPad, Mac and Apple Watch, in seven languages</li></ul>
-          <p className="soon-meta">Coming soon to iPhone, iPad, Mac and Apple Watch.</p>
+          <p className="soon-meta">Coming soon to iPhone, iPad, Mac and Apple Watch, and in beta now.</p>
+          <div className="links"><a className="tlink" href={links.jotfieldBeta}>Join the beta &rarr;</a><a className="tlink" href={`${BASE}jotfield/support/`}>Help &rarr;</a></div>
         </div>
       </div>
       <div className="duo jdemo">
