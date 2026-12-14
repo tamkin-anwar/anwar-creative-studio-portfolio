@@ -9,6 +9,15 @@ export type JournalEntry = {
 
 export const journal: JournalEntry[] = [
   {
+    // Set to the day Jotfield goes on sale before merging.
+    date: '2026-12-15',
+    product: 'Jotfield',
+    title: 'Jotfield is on the App Store',
+    body:
+      'Jotfield is out for iPhone, iPad, Mac and Apple Watch. It’s a notes app that opens on what’s still open: it reads your notes on your device for the lines you meant to come back to and lists them in your own words, with the reason each one is there. It’s free to write, search and export everything. Jotfield Pro adds sync between your devices and the web, shared notes, version history and a daily summary, for $4.99 a month or $39.99 a year, with two weeks free to start.',
+    link: { label: 'Get Jotfield', href: 'https://apps.apple.com/app/id6847237368' },
+  },
+  {
     date: '2026-12-14',
     product: 'Jotfield',
     title: 'A first look at Jotfield',

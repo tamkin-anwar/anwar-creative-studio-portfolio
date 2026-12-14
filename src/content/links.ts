@@ -1,6 +1,7 @@
 export const links = {
   artha: 'https://arthaapp.com',
   corres: 'https://corres.app',
+  jotfield: 'https://apps.apple.com/app/id6847237368',
   corresBeta: 'https://testflight.apple.com/join/ntjvUNCR',
   arthaBeta: 'https://testflight.apple.com/join/hj61wEUG',
   tether: 'https://chromewebstore.google.com/detail/tether-watch-together/hbdlgagknjnijflkgjdelehjibapehpi',

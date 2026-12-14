@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { IPhoneBezel } from '../devices/Bezels'
+import { links } from '../../content/links'
 
 const BASE = import.meta.env.BASE_URL
 
-// Jotfield isn't out yet, so it gets its own section below the two flagships
-// rather than a card beside them. The phone is drawn in Jotfield's own design
+// Jotfield is the newest app, so it has its own section below the two
+// flagships rather than a card beside them. The phone is drawn in Jotfield's own design
 // system (paper, New York, one vermilion point) from its App Store shots, with
 // sample notes. The circles work: tap one and the line leaves the list, as in
 // the app. The first one ticks itself once, when the phone comes into view.
@@ -71,13 +72,14 @@ export function JotfieldSection() {
       <div className="intro">
         <div>
           <div className="appname"><img src={`${BASE}press/jotfield-icon.png`} alt="" loading="lazy" decoding="async" /><span><b id="jotfield-title">Jotfield</b><small>Notes that know what&rsquo;s still open.</small></span></div>
-          <p className="soon">Coming soon</p>
+          <p className="soon">New</p>
           <h2 className="h2">The notes you meant to come back to.</h2>
           <p className="lead">Jotfield reads your notes on your device for the lines that are still open: something you said you&rsquo;d do, a question you haven&rsquo;t answered, someone you&rsquo;re waiting on. It opens on that short list, in your own words, with the reason each one is there.</p>
         </div>
         <div>
           <ul className="ticks"><li>Read on your device, with no cloud AI, and synced end-to-end encrypted</li><li>Checklists, links between notes, photos, and recordings written out as you speak</li><li>iPhone, iPhone Duo, iPad, Mac and Apple Watch, in seven languages</li></ul>
-          <p className="soon-meta">Coming soon to iPhone, iPad, Mac and Apple Watch.</p>
+          <p className="soon-meta">On the App Store for iPhone, iPad, Mac and Apple Watch.</p>
+          <div className="links"><a className="tlink" href={links.jotfield}>Get Jotfield &rarr;</a><a className="tlink" href={`${BASE}jotfield/support/`}>Help &rarr;</a></div>
         </div>
       </div>
       <div className="duo jdemo">

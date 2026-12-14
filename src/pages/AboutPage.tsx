@@ -33,10 +33,10 @@ export function AboutPage() {
         </p>
 
         <p>
-          Next is <strong>Jotfield</strong>, a notes app that reads your notes on your device for what&rsquo;s
+          Our newest app is <strong>Jotfield</strong>, a notes app that reads your notes on your device for what&rsquo;s
           still open: something you said you&rsquo;d do, a question you haven&rsquo;t answered, someone you&rsquo;re
-          waiting on. It&rsquo;s coming soon to iPhone, iPad, Mac and Apple Watch.{' '}
-          <a href={`${import.meta.env.BASE_URL}#jotfield`}>A first look</a>
+          waiting on. It&rsquo;s on the App Store for iPhone, iPad, Mac and Apple Watch.{' '}
+          <a href={links.jotfield} target="_blank" rel="noreferrer">Get Jotfield</a>
         </p>
         <p>
           We also make <strong>Tether</strong>, a Chrome extension for watching shows and movies in sync with
