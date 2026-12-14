@@ -131,13 +131,14 @@
   .bar { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(20px) saturate(150%); -webkit-backdrop-filter: blur(20px) saturate(150%);
          background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--line); }
   .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  /* 44px tall to a finger, the same 28px to the eye */
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; padding: 8px 0; margin: -8px 0; }
   .brand img { width: 28px; height: 28px; border-radius: 7px; }
   .brand span { font-family: var(--serif); font-size: 21px; letter-spacing: -.01em; }
   .nav { display: flex; align-items: center; gap: 26px; font-size: 14.5px; color: var(--sec); }
   .nav a { text-decoration: none; }
   /* A finger-sized target on phones, without moving the bar's layout. */
-  :where(.nav a:not(.btn)) { display: inline-block; padding: 12px 4px; margin: -12px -4px; }
+  :where(.nav a:not(.btn)) { display: inline-block; padding: 12px 8px; margin: -12px -8px; }
   .nav a:hover { color: var(--ink); }
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 22px; border-radius: 999px;
          font: 600 15px/1 var(--sans); text-decoration: none; transition: transform .2s ease, background .2s ease; white-space: nowrap; }
@@ -146,7 +147,8 @@
   .btn.primary:hover { background: color-mix(in srgb, var(--ink) 88%, var(--accent)); }
   .btn.ghost { border: 1px solid var(--line-2); color: var(--ink); }
   .btn.ghost:hover { border-color: var(--ter); }
-  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; }
+  .btn.small { height: 36px; padding: 0 16px; font-size: 14px; position: relative; }
+  .btn.small::after { content: ""; position: absolute; inset: -4px 0; }
   .btn:focus-visible, .nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
   .skip { position: absolute; left: 16px; top: -100px; z-index: 50; padding: 10px 16px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
@@ -264,13 +266,15 @@
 
   /* FAQ */
   .faq { max-width: 780px; margin-inline: auto; }
-  details { border-top: 1px solid var(--line); padding: 20px 0; }
+  /* the padding sits on the question itself, so the whole row is the tap area */
+  details { border-top: 1px solid var(--line); }
   details:last-child { border-bottom: 1px solid var(--line); }
-  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; font-size: 18px; font-weight: 500; }
+  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 18px; font-weight: 500; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: "+"; color: var(--ter); font-weight: 300; font-size: 24px; line-height: 1; transition: transform .2s ease; }
   details[open] summary::after { transform: rotate(45deg); }
-  details p { color: var(--sec); margin: 12px 0 0; max-width: 40em; }
+  details[open] { padding-bottom: 20px; }
+  details p { color: var(--sec); margin: -8px 0 0; max-width: 40em; }
 
   /* Getting started */
   .steps { list-style: none; padding: 0; margin: 0 auto 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; max-width: 980px; counter-reset: step; text-align: left; }
@@ -292,7 +296,7 @@
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 32px; }
   footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
   footer a { text-decoration: none; color: var(--sec); }
-  footer nav a, footer .mail a { display: inline-block; padding: 12px 2px; margin: -12px -2px; }
+  footer nav a, footer .mail a { display: inline-block; padding: 12px 6px; margin: -12px -6px; }
   footer a:hover { color: var(--ink); }
   footer .from a { font-family: var(--serif); font-size: 17px; letter-spacing: -.01em; color: var(--ink); }
   footer .from .pt { display: inline-block; width: .11em; height: .11em; border-radius: 50%; background: #e2ac5f; margin-left: .03em; }
@@ -326,9 +330,9 @@
        it wraps to a second line of the nav, which is clipped away (the clip
        leaves room for the links' finger-sized padding and the focus ring).
        Only then does the wordmark go the same way, and the mark stands alone. */
-    .nav { flex: 0 1000 auto; height: 36px; flex-flow: row-reverse wrap; align-content: flex-start; gap: 16px; row-gap: 40px; clip-path: inset(-14px -8px); }
+    .nav { flex: 0 1000 auto; height: 36px; flex-flow: row-reverse wrap; align-content: flex-start; gap: 16px; row-gap: 40px; clip-path: inset(-14px); }
     .nav .btn { order: -1; }
-    .brand { flex: 0 1 auto; min-width: 28px; height: 28px; flex-wrap: wrap; overflow: hidden; }
+    .brand { flex: 0 1 auto; min-width: 28px; height: 44px; flex-wrap: wrap; row-gap: 16px; overflow: hidden; }
     .brand span { line-height: 28px; }
     /* two spare pixels that give way first, so the hair's breadth the mark
        yields while the nav is still shrinking doesn't cost it the wordmark */
@@ -358,7 +362,10 @@
   .langs { display: flex; flex-wrap: wrap; gap: 0 14px; margin: 18px 0 6px; font-size: 13px; }
   .langs a { color: var(--sec); text-decoration: none; padding: 5px 0; margin: 0; }
   .langs a:hover, .langs a[aria-current] { color: var(--ink); }
-  @media (hover: none) and (pointer: coarse) { .langs a { padding: 9px 0; } }
+  /* on a touch screen each language is a finger-sized target; the side padding
+     fills exactly half the gap on either side and the extra height overlaps,
+     so nothing moves */
+  @media (hover: none) and (pointer: coarse) { .langs a { padding: 10px 7px; margin: -1px -7px; } }
 </style>
 </head>
 <body>

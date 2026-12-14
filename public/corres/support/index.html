@@ -42,13 +42,14 @@
   hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 24px; }
   .mark { width: 56px; height: 56px; border-radius: 14px; display: block; }
   .back { font-size: 14px; color: var(--ter); text-decoration: none; }
-  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details { border-top: 1px solid var(--line); }
   details:last-of-type { border-bottom: 1px solid var(--line); }
-  summary { cursor: pointer; color: var(--ink); font-weight: 600; list-style: none; }
+  summary { cursor: pointer; color: var(--ink); font-weight: 600; list-style: none; padding: 14px 0; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: "+"; float: right; color: var(--ter); }
   details[open] summary::after { content: "–"; }
-  details p { margin: 10px 0 0; }
+  details[open] { padding-bottom: 14px; }
+  details p { margin: -4px 0 0; }
 </style>
 </head>
 <body>
