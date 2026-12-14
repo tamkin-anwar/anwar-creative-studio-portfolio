@@ -28,6 +28,7 @@ const columns = [
     items: [
       { label: 'Artha', href: 'https://arthaapp.com/support' },
       { label: 'Corres', href: 'https://corres.app/support/' },
+      { label: 'Jotfield', href: `${BASE}jotfield/support/` },
       { label: 'Contact', href: `${BASE}contact/` },
     ],
   },

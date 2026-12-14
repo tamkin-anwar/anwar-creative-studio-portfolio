@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Jotfield Privacy Policy · Anwar Creative Studio</title>
+<meta name="description" content="Jotfield keeps your notes on your devices. With sync, they are encrypted before they leave, so no one else can read them." />
+<link rel="canonical" href="https://anwarcreativestudio.com/jotfield/privacy/" />
+<link rel="icon" href="/jotfield/img/mark.svg" type="image/svg+xml" />
+<link rel="icon" href="/jotfield/img/icon-192.png" type="image/png" />
+<style>
+  :root { --ground: #f5f2ea; --ink: #17150f; --sec: #5f5a50; --ter: #6e685d; --line: rgba(23,21,15,.12); --mark: #c23b15; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #0d0d0c; --ink: #efede6; --sec: #a6a297; --ter: #8c887e; --line: rgba(255,255,255,.1); --mark: #ff7a52; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 20px 96px; }
+  h1, h2 { font-family: ui-serif, "New York", "Iowan Old Style", Charter, Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
+  h1 { font-size: 44px; line-height: 1.1; margin: 20px 0 8px; }
+  h2 { font-size: 24px; margin: 44px 0 8px; }
+  p, li { color: var(--sec); overflow-wrap: break-word; }
+  strong { color: var(--ink); font-weight: 600; }
+  ul { padding-left: 1.2em; }
+  li { margin: 6px 0; }
+  a { color: var(--mark); }
+  .eyebrow { font: 12px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--ter); }
+  .lede { font-size: 20px; color: var(--ink); }
+  .back, footer a { display: inline-block; padding: 12px 2px; margin: -12px -2px; }
+  .back { font-size: 14px; color: var(--ter); text-decoration: none; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 24px; }
+  footer { font-size: 14px; color: var(--ter); }
+  footer a { color: var(--ter); }
+  .mark { display: block; width: auto; height: 48px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/#jotfield">&larr; Jotfield</a>
+  <img class="mark" src="/jotfield/img/mark.svg" alt="" />
+  <p class="eyebrow">Jotfield</p>
+  <h1>Privacy Policy</h1>
+  <p class="lede">Jotfield keeps your notes on your devices. If you turn on sync, they are encrypted before they leave, so no one else can read them: not Apple, not our servers, not us.</p>
+  <p>Effective November 27, 2026; updated December 12, 2026. Jotfield is made by Anwar Creative Studio LLC, a California limited liability company (&ldquo;we&rdquo;). This policy covers Jotfield for iPhone, iPad and Mac, and Jotfield on the web.</p>
+
+  <h2>Without sync</h2>
+  <p>Nothing you write leaves your device. Your notes, what Jotfield finds still open in them, your choices and your settings are stored in Jotfield&rsquo;s private storage on your iPhone, iPad or Mac, which Apple encrypts and other apps can&rsquo;t read. Jotfield finds what&rsquo;s still open on your device, with its own rules and, where available, Apple Intelligence running on the device. Nothing is sent anywhere to decide it.</p>
+  <p>The widget, the Share extension and quick capture pass notes between parts of Jotfield on the same device, through storage only Jotfield can read.</p>
+
+  <h2>With sync</h2>
+  <p>Sync is optional. When you turn it on, each note is encrypted on your device with AES-256-GCM, under a key that only your devices and your recovery key can open. Our servers store the sealed result and can&rsquo;t read it. This is what our sync service holds for your account:</p>
+  <ul>
+    <li><strong>An account number</strong> we generate, and the date it was made.</li>
+    <li><strong>Your Sign in with Apple identifier.</strong> Jotfield asks Apple only to confirm it&rsquo;s you. It doesn&rsquo;t ask for your name or email address, so we never receive them. If Apple gives us a token for your sign-in, we keep it only so we can end Jotfield&rsquo;s access with Apple when you delete your account.</li>
+    <li><strong>Your encrypted notes, choices and settings,</strong> each with a random identifier, its kind (note, choice or settings), whether it was deleted, a change number and the time it changed. The content itself is sealed.</li>
+    <li><strong>Photos and files you add to notes,</strong> sealed on your device with a key of their own. That key is kept only inside the note, which is itself sealed, so we can&rsquo;t open them. We keep each one&rsquo;s random identifier, its sealed size, which account&rsquo;s storage it counts against, and when it arrived. Photos are stored without their location or camera details; other files are kept exactly as you added them.</li>
+    <li><strong>Recordings you make in a note</strong> are kept the same way, as sealed files only you and the people in the note can open. The words are transcribed on your device by Apple&rsquo;s speech model; the sound is never sent to us or anyone else to be transcribed. Jotfield uses the microphone only while you&rsquo;re recording.</li>
+    <li><strong>Your account key, sealed under your recovery key,</strong> so you can unlock a new device. We never receive the recovery key, so we can&rsquo;t open it.</li>
+    <li><strong>Signed-in devices:</strong> a scrambled (hashed) copy of each device&rsquo;s sign-in, a plain label such as &ldquo;iPhone&rdquo;, &ldquo;Mac&rdquo; or &ldquo;Safari on Mac&rdquo;, and when it was last used.</li>
+    <li><strong>Linking a browser:</strong> while you link a browser to your account, a short-lived request holds the browser&rsquo;s label and your account key sealed so that only that browser can open it. It expires within minutes.</li>
+    <li><strong>Jotfield Pro:</strong> whether your account has Pro, until when, and whether the purchase was made in the App Store or in Apple&rsquo;s test environment. Your device sends Apple&rsquo;s signed purchase records so we can check them, and Apple tells us directly when a subscription renews or is refunded. We keep only those results and Apple&rsquo;s reference number for the subscription, which says nothing about you or how you paid.</li>
+  </ul>
+  <p>Our sync service runs on Cloudflare, which processes this data for us. Like most web services, Cloudflare handles the IP address of each request to deliver it and to protect the service from abuse. We don&rsquo;t keep IP addresses with your account.</p>
+
+  <h2>Jotfield on the web</h2>
+  <p>You open Jotfield on the web by linking a browser from a device that&rsquo;s already signed in. The browser receives your account key directly from that device, sealed so only the browser can open it. Your notes are decrypted in the browser and kept in its own storage, under a key the page can use but can&rsquo;t read out. Signing out of the browser erases everything it kept.</p>
+
+  <h2>Sharing a note</h2>
+  <p>Sharing is optional. When you share a note, your device makes a new key for that note alone and puts it in the link, after the &ldquo;#&rdquo;. Browsers never send that part of a link to any server, so we never receive the key and can&rsquo;t read the shared note. Everyone with the edit link can open and edit it, and everyone with the view link can read it, so send them only to people you mean to.</p>
+  <ul>
+    <li><strong>What our sync service holds for a shared note:</strong> the note and each person&rsquo;s name in it, all sealed under the note&rsquo;s key; a random number for the share; a scrambled (hashed) copy of the link&rsquo;s secret part, so we can check a link without being able to remake it; and, for each person in it, a random member number, whether they shared it or joined it, whether they can edit or only read, whether they joined in a browser, and when. For a view link, we keep a scrambled copy of its secret part too.</li>
+    <li><strong>Notifications for shared notes,</strong> if you allow them: your iPhone&rsquo;s notification token, which account it belongs to, and when it was last used. A notification says only which shared note changed and which member changed it, as numbers; your iPhone turns them into the note&rsquo;s title and the person&rsquo;s name itself. Turning the setting off, or deleting your account, deletes the token.</li>
+    <li><strong>Locked notes</strong> are kept behind Face ID, Touch ID or your passcode on your devices. Whether a note is locked travels with it, encrypted like the rest; Face ID and your passcode never leave your device, and we never see them.</li>
+    <li><strong>People who join in a browser</strong> don&rsquo;t need an account. Their browser keeps the note and its key in its own storage, and we keep a scrambled copy of a sign-in for that one note.</li>
+    <li><strong>The name you show</strong> is the one you type when you share or join. Only the people in the note can read it.</li>
+    <li><strong>Photos and files in a shared note</strong> can be opened by everyone in it, since their keys are in the note. Ones added by people who joined in a browser count against the storage of whoever shared the note, and stay with the note after sharing stops.</li>
+    <li><strong>Live editing:</strong> while the note is open, your device tells the others you&rsquo;re there, sealed under the note&rsquo;s key. We pass it on and keep nothing.</li>
+    <li><strong>Removing someone, or stopping sharing,</strong> ends their access through our service at once. Removing someone also turns off the note&rsquo;s links, and stopping sharing deletes everything above. Anyone who already had the note keeps what they had, as with any note someone has read, because the note&rsquo;s key can&rsquo;t be taken back from their device.</li>
+  </ul>
+
+  <h2>Purchases</h2>
+  <p>Jotfield Pro is sold through the App Store. Apple handles payment and we receive no card details. When you buy Pro while signed in to sync, the purchase carries your sync account number so it can only unlock your account.</p>
+
+  <h2>Your age</h2>
+  <p>Where the law asks apps to check (for example California, from January 1, 2027), Jotfield asks Apple for the age range you have shared with Apple, such as &ldquo;18 or over&rdquo;, and never your birthday. You can decline. The answer stays on your device and is never sent to us. Jotfield works the same for everyone: no ads, no tracking and no profiles, at any age.</p>
+
+  <h2>What we don&rsquo;t do</h2>
+  <ul>
+    <li>No advertising, no analytics or tracking SDKs, and no selling or sharing of your personal information.</li>
+    <li>Your notes are never used to train AI models, ours or anyone else&rsquo;s.</li>
+    <li>No one at Anwar Creative Studio can read your notes, and we can&rsquo;t hand anyone something we can&rsquo;t read.</li>
+  </ul>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li><strong>On your devices:</strong> until you delete a note (it waits in Recently Deleted for 30 days first) or delete the app. Jotfield on Apple Watch keeps a copy of your Open list, sent straight from your iPhone, never through us.</li>
+    <li><strong>On our sync service:</strong> until you delete your sync account. A photo or file is also deleted once no note, deleted note or earlier version on your device still holds it. Deleting your account erases everything above at once. Our hosting provider&rsquo;s automatic recovery copies can hold sealed data for up to 30 days more, and then it&rsquo;s gone.</li>
+    <li><strong>A device&rsquo;s sign-in:</strong> until you sign that device out or delete your account.</li>
+    <li><strong>A shared note:</strong> until whoever shared it stops sharing it or deletes their account. Your membership in someone else&rsquo;s note ends when you leave it, they remove you, or you delete your account.</li>
+    <li><strong>Emails you send us:</strong> only as long as we need to answer you, and sooner if you ask.</li>
+  </ul>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li><strong>Take your notes with you.</strong> Export any note as a Markdown file, at any time, Pro or not.</li>
+    <li><strong>Delete your sync account</strong> in Jotfield (Settings, Sync, Delete Sync Account). This erases everything our service holds and asks Apple to end Jotfield&rsquo;s use of your Apple Account. Notes on your devices stay. If you&rsquo;re subscribed to Jotfield Pro, cancel the subscription separately in your Apple Account; deleting the account doesn&rsquo;t cancel it.</li>
+    <li><strong>Stop using Sign in with Apple</strong> with Jotfield at any time in your Apple Account settings. Jotfield signs that device out of sync when you do.</li>
+    <li><strong>Ask us</strong> what we hold about you, or to correct or delete it, at <a href="mailto:contact@anwarcreativestudio.com">contact@anwarcreativestudio.com</a>. We answer within 30 days. Because we hold so little, and nothing we can read from your notes, there&rsquo;s usually nothing more to share or delete than what&rsquo;s listed above.</li>
+  </ul>
+  <p>If you live in California, you have the right to know what personal information we collect, use and disclose, to delete it, to correct it, and to opt out of its sale or sharing (we don&rsquo;t sell or share it), and we won&rsquo;t treat you differently for using these rights. If you live in the European Economic Area or the United Kingdom, you can also object to or restrict processing, get your data in a portable form, and complain to your data protection authority. We process sync data to provide the service you asked for.</p>
+
+  <h2>Children</h2>
+  <p>Jotfield isn&rsquo;t directed to children under 13, and we don&rsquo;t knowingly collect personal information from them. If you believe a child under 13 has given us personal information, write to us and we&rsquo;ll delete it.</p>
+
+  <h2>Changes and contact</h2>
+  <p>We&rsquo;ll update this page if anything changes and note the date above, and tell you in Jotfield if a change is significant. Questions or requests about your data: <a href="mailto:contact@anwarcreativestudio.com">contact@anwarcreativestudio.com</a>.</p>
+
+  <hr />
+  <footer><a href="/#jotfield">Jotfield</a> &middot; <a href="/jotfield/support/">Help</a> &middot; <a href="/jotfield/terms/">Terms</a> &middot; <a href="https://anwarcreativestudio.com">Anwar Creative Studio</a></footer>
+</main>
+</body>
+</html>

@@ -37,6 +37,8 @@ The first builds this checkout and tests it; the second tests the live sites. Bo
 - `public/og-image.png`: the card shown when a link to the site is shared.
 - `design/`: the design record, every homepage concept and the logo study. Not deployed.
 
-Corres also has a copy of its site at anwarcreativestudio.com/corres/ (static, `public/corres/`), with its iPhone Duo section, support, terms and the privacy policy (what each service sees, how long each record is kept, and how to delete it). `scripts/publish-corres-app.sh` publishes the same files to corres.app; edit them here, never in corres-site. Keep `public/google3cee5c276a72f1e6.html`: it proves the domain to Google.
+Corres also has a copy of its site at anwarcreativestudio.com/corres/ (static, `public/corres/`), with its iPhone Duo section, support, terms and the privacy policy (what each service sees, how long each record is kept, and how to delete it). `scripts/publish-corres-app.sh` publishes the same files to corres.app; edit them here, never in corres-site.
+
+Jotfield’s help, privacy policy and terms are at anwarcreativestudio.com/jotfield/support/, /privacy/ and /terms/ (static, `public/jotfield/`), copied from `Web/public/` in the Jotfield repo with the links pointed here. Change both when the words change. /jotfield/ itself forwards to the Jotfield section of the homepage. Keep `public/google3cee5c276a72f1e6.html`: it proves the domain to Google.
 
 Built by Anwar Creative Studio.
