@@ -23,6 +23,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
@@ -304,18 +305,26 @@ def page(lang, tr):
     return s
 
 
+def lastmod(rel):
+    """When a page last changed: today if it differs from the last commit, otherwise that commit's date."""
+    path = os.path.relpath(os.path.join(OUT, rel), ROOT)
+    git = lambda *args: subprocess.run(('git',) + args, cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+    if git('rev-parse', '--is-shallow-repository') == 'true':
+        raise SystemExit('sitemap dates need the full git history: run git fetch --unshallow first')
+    if git('status', '--porcelain', '--', path):
+        return __import__('datetime').date.today().isoformat()
+    return git('log', '-1', '--format=%cs', '--', path)
+
+
 def sitemap():
-    stamp = os.environ.get('LASTMOD') or __import__('datetime').date.today().isoformat()
     path = os.path.join(OUT, 'sitemap.xml')
-    old = open(path, encoding='utf-8').read()
-    keep = re.findall(r'<url>\s*<loc>(https://corres\.app/(?:privacy|terms|support)/)</loc>\s*<lastmod>([^<]+)</lastmod>\s*</url>', old)
     alt = ''.join('\n    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>' % (L['tag'], SITE, L['slug'] + '/' if L['slug'] else '') for L in LANGS)
     alt += '\n    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % SITE
     rows = []
     for L in LANGS:
-        rows.append('  <url>\n    <loc>%s%s</loc>\n    <lastmod>%s</lastmod>%s\n  </url>' % (SITE, L['slug'] + '/' if L['slug'] else '', stamp, alt))
-    for loc, mod in keep:
-        rows.append('  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>' % (loc, mod))
+        rows.append('  <url>\n    <loc>%s%s</loc>\n    <lastmod>%s</lastmod>%s\n  </url>' % (SITE, L['slug'] + '/' if L['slug'] else '', lastmod(os.path.join(L['slug'], 'index.html')), alt))
+    for page in ('privacy', 'terms', 'support'):
+        rows.append('  <url>\n    <loc>%s%s/</loc>\n    <lastmod>%s</lastmod>\n  </url>' % (SITE, page, lastmod(page + '/index.html')))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
            '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(rows) + '\n</urlset>\n')
     open(path, 'w', encoding='utf-8').write(xml)

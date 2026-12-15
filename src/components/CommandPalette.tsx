@@ -35,8 +35,8 @@ const ITEMS: Item[] = [
   { group: 'Elsewhere', label: 'Email us', description: links.email, href: `mailto:${links.email}` },
 ].filter((item) => item.href)
 
-export function CommandPalette() {
-  const [open, setOpen] = useState(false)
+export function CommandPalette({ defaultOpen = false }: { defaultOpen?: boolean }) {
+  const [open, setOpen] = useState(defaultOpen)
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState(0)
   const inputRef = useRef<HTMLInputElement>(null)

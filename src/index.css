@@ -130,6 +130,11 @@ a {
 /* journal */
 .journal-list { list-style: none; padding: 0; display: flex; flex-direction: column; border-top: 1px solid var(--line); }
 .journal-entry { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.journal-entry { scroll-margin-top: 84px; position: relative; }
+/* the entry a link or the feed opened: a gold mark beside it */
+.journal-entry:target::before { content: ""; position: absolute; left: -14px; top: var(--space-3); bottom: var(--space-3); width: 2px; border-radius: 1px; background: var(--accent-warm); }
+.prose-page .journal-title a { color: inherit; text-decoration: none; }
+.prose-page .journal-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .prose-page .journal-meta { font-size: var(--text-label); color: var(--ink-faint); letter-spacing: 0.04em; }
 .prose-page h2.journal-title { font-family: var(--font-display); font-size: 1.5rem; text-transform: none; letter-spacing: 0; color: var(--ink); margin-top: 0; }
 

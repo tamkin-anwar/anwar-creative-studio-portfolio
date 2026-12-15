@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node
 import { fileURLToPath } from 'node:url'
 import { homedir } from 'node:os'
 import { join } from 'node:path'
+import { PAGES } from '../site-pages.mjs'
 
 export const ROOT = fileURLToPath(new URL('../..', import.meta.url))
 export const OUT = join(ROOT, 'scripts/sweep/out')
@@ -52,7 +53,8 @@ if (LOCAL && !process.env.ACS && !process.argv[1].endsWith('run.mjs') && !(await
 const locs = (file) => [...readFileSync(join(ROOT, file), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname)
 
 // Every page in the two sitemaps, so a page added to a sitemap is tested without touching this folder.
-export const ACS_PATHS = locs('public/sitemap.xml')
+// The studio's sitemap is built from scripts/site-pages.mjs.
+export const ACS_PATHS = PAGES.map((page) => page.path)
 export const COR_PATHS = locs('public/corres/sitemap.xml')
 const INNER = ['/privacy/', '/terms/', '/support/']
 // corres.app's home page in each language: '' is English, then 'ja', 'zh-hans' and so on.

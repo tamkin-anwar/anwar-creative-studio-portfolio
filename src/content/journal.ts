@@ -5,7 +5,19 @@ export type JournalEntry = {
   body: string
   product?: 'Corres' | 'Artha' | 'Jotfield' | 'Studio'
   link?: { label: string; href: string }
+  // The entry's address, /journal/#<date>-<title>, is also its id in the RSS feed. To reword a
+  // published title, keep its old address here so links and feed readers don't see a new entry.
+  slug?: string
 }
+
+/** The entry's anchor on the Newsroom page: 2026-12-15-jotfield-is-in-beta */
+export const entryId = (entry: Pick<JournalEntry, 'date' | 'title' | 'slug'>) =>
+  entry.slug ??
+  `${entry.date}-${entry.title
+    .toLowerCase()
+    .replace(/[\u2019']/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')}`
 
 export const journal: JournalEntry[] = [
   {

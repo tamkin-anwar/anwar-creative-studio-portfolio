@@ -61,6 +61,7 @@
 /* inner pages: titles share the homepage's display cut (lighter, tighter, soft); optical size follows the size */
 
 .page h1 { font-weight: 350; letter-spacing: -0.025em; font-variation-settings: "SOFT" 30; text-wrap: balance; }
+@media (min-width: 900px) { .page h1 { font-family: var(--font-display-mid); } }
 
 .prose-page .endmark { font-size: 1.15em; color: var(--ink); }
 

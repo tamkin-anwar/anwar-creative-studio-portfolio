@@ -10,7 +10,7 @@
 
 .hero { padding-block: 56px 0; }
 
-.hero h1 { font-family: var(--font-display); font-weight: 340; font-size: clamp(3rem, 8.4vw, 6.9rem); line-height: .98; letter-spacing: -0.035em; font-variation-settings: "opsz" 144, "SOFT" 30; margin: 0; max-width: 11.5ch; }
+.hero h1 { font-family: var(--font-display-large); font-weight: 340; font-size: clamp(3rem, 8.4vw, 6.9rem); line-height: .98; letter-spacing: -0.035em; font-variation-settings: "opsz" 144, "SOFT" 30; margin: 0; max-width: 11.5ch; }
 
 .hero h1 .ln { display: block; overflow: clip; padding-bottom: .06em; }
 
@@ -69,7 +69,7 @@
 
 .flag .appname b { font-size: 1.6rem; }
 
-.flag-q { font-family: var(--font-display); font-weight: 350; font-size: clamp(1.45rem, 2.5vw, 1.95rem); line-height: 1.14; letter-spacing: -0.02em; font-variation-settings: "opsz" 72, "SOFT" 30; margin: 0; text-wrap: balance; }
+.flag-q { font-family: var(--font-display-mid); font-weight: 350; font-size: clamp(1.45rem, 2.5vw, 1.95rem); line-height: 1.14; letter-spacing: -0.02em; font-variation-settings: "opsz" 72, "SOFT" 30; margin: 0; text-wrap: balance; }
 
 .flag-a { color: var(--ink-2); margin: 12px 0 0; max-width: 30rem; }
 
@@ -206,7 +206,7 @@
 
 .kicker { font-size: 14px; font-weight: 500; color: var(--ink-3); margin: 0 0 14px; }
 
-.h2 { font-family: var(--font-display); font-weight: 350; font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.04; letter-spacing: -0.03em; font-variation-settings: "opsz" 120, "SOFT" 30; margin: 0; max-width: 18ch; text-wrap: balance; }
+.h2 { font-family: var(--font-display-large); font-weight: 350; font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.04; letter-spacing: -0.03em; font-variation-settings: "opsz" 120, "SOFT" 30; margin: 0; max-width: 18ch; text-wrap: balance; }
 
 .lead { color: var(--ink-2); font-size: 1.12rem; max-width: 32rem; margin: 18px 0 0; }
 
@@ -397,20 +397,20 @@
 
 .close { padding-block: 128px 0; }
 
-.close p { font-family: var(--font-display); font-weight: 350; font-size: clamp(1.6rem, 3.4vw, 2.5rem); letter-spacing: -0.025em; line-height: 1.2; font-variation-settings: "opsz" 96, "SOFT" 40; margin: 0; max-width: 24ch; }
+.close p { font-family: var(--font-display-large); font-weight: 350; font-size: clamp(1.6rem, 3.4vw, 2.5rem); letter-spacing: -0.025em; line-height: 1.2; font-variation-settings: "opsz" 96, "SOFT" 40; margin: 0; max-width: 24ch; }
 
 /* display type: the optical sizes above are for desktop sizes. As the headings shrink, Fraunces'
    display cut plus tight tracking closes up word spaces, so smaller screens step both down. */
 
 @media (max-width: 1099px) {
-  .h2 { font-variation-settings: "opsz" 72, "SOFT" 30; letter-spacing: -0.025em; }
-  .close p { font-variation-settings: "opsz" 60, "SOFT" 40; letter-spacing: -0.02em; }
+  .h2 { font-family: var(--font-display-mid); font-variation-settings: "opsz" 72, "SOFT" 30; letter-spacing: -0.025em; }
+  .close p { font-family: var(--font-display-mid); font-variation-settings: "opsz" 60, "SOFT" 40; letter-spacing: -0.02em; }
 }
 
 @media (max-width: 720px) {
-  .hero h1 { font-variation-settings: "opsz" 72, "SOFT" 30; letter-spacing: -0.025em; }
-  .h2 { font-variation-settings: "opsz" 40, "SOFT" 30; letter-spacing: -0.015em; }
-  .close p { font-variation-settings: "opsz" 32, "SOFT" 40; letter-spacing: -0.01em; }
+  .hero h1 { font-family: var(--font-display-mid); font-variation-settings: "opsz" 72, "SOFT" 30; letter-spacing: -0.025em; }
+  .h2 { font-family: var(--font-display); font-variation-settings: "opsz" 40, "SOFT" 30; letter-spacing: -0.015em; }
+  .close p { font-family: var(--font-display); font-variation-settings: "opsz" 32, "SOFT" 40; letter-spacing: -0.01em; }
 }
 
 /* ---------- Apple's official Product Bezels (Apple Design Resources), unmodified; live screens sit behind the glass ---------- */

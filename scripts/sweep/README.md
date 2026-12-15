@@ -29,7 +29,7 @@ Run one or a few with `only=`, or start a check directly: `node scripts/sweep/wi
 | `links` | Does every link and image on every page answer? |
 | `pages` | The slow one. Opens every page at 13 screen sizes and reports pages that didn't load, script errors, files that failed, broken pictures and sideways scrolling. |
 
-The pages come from the two sitemaps (`public/sitemap.xml` and `public/corres/sitemap.xml`), so a new page or a new language is tested as soon as it is in its sitemap.
+The pages come from the two sitemaps (`scripts/site-pages.mjs`, which the studio's sitemap is built from, and `public/corres/sitemap.xml`), so a new page or a new language is tested as soon as it is in its sitemap.
 
 `pages` takes options: `sizes=all` for all 22 screen sizes, `scheme=dark`, `langs=all` for corres.app's home page in every language, `page=journal` for only the pages whose address contains that text, and `shots=all` (or a size's name) to save a full-page screenshot of each page. `sheet.mjs` lays those screenshots side by side in one picture to look over by eye.
 

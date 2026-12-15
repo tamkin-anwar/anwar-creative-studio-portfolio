@@ -28,3 +28,70 @@
   font-display: swap;
   src: url('/fonts/jetbrains-mono-400.woff2') format('woff2');
 }
+
+/* Stand-ins for the moment before those fonts arrive: fonts every Mac, iPhone and PC already has,
+   scaled to the same width and height, so a line breaks in the same place and nothing moves
+   when the real font takes over. size-adjust is the web font's width over the stand-in's,
+   measured on the site's own words; the overrides are the web font's ascent and descent
+   divided by it. Fraunces gets narrower as its optical size grows, so it has three: for text
+   sizes (opsz up to 48), middle (about 72) and the largest headings (96 and up). */
+
+@font-face {
+  font-family: 'Fraunces Text Fallback';
+  font-weight: 100 500;
+  src: local('Georgia'), local('Gelasio');
+  size-adjust: 103.0%;
+  ascent-override: 95.0%;
+  descent-override: 24.8%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Fraunces Mid Fallback';
+  font-weight: 100 500;
+  src: local('Georgia'), local('Gelasio');
+  size-adjust: 93.0%;
+  ascent-override: 105.2%;
+  descent-override: 27.4%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Fraunces Large Fallback';
+  font-weight: 100 500;
+  src: local('Georgia'), local('Gelasio');
+  size-adjust: 83.0%;
+  ascent-override: 117.8%;
+  descent-override: 30.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Fraunces Text Fallback';
+  font-weight: 600 900;
+  src: local('Georgia Bold'), local('Georgia-Bold'), local('Gelasio Bold');
+  size-adjust: 96.0%;
+  ascent-override: 101.9%;
+  descent-override: 26.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  font-weight: 400 500;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Roboto');
+  size-adjust: 106.8%;
+  ascent-override: 90.7%;
+  descent-override: 22.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Fallback';
+  font-weight: 400;
+  src: local('Courier New'), local('CourierNewPSMT'), local('Liberation Mono');
+  size-adjust: 100.0%;
+  ascent-override: 102.0%;
+  descent-override: 30.0%;
+  line-gap-override: 0%;
+}

@@ -1,26 +1,16 @@
-import type { ComponentType } from 'react'
-import { mount } from './lib/mount.tsx'
 import './index.css'
-import { AboutPage } from './pages/AboutPage.tsx'
-import { ContactPage } from './pages/ContactPage.tsx'
-import { PrivacyPage } from './pages/PrivacyPage.tsx'
-import { TermsPage } from './pages/TermsPage.tsx'
-import { JournalPage } from './pages/JournalPage.tsx'
-import { PressPage } from './pages/PressPage.tsx'
-import { ExperimentsPage } from './pages/ExperimentsPage.tsx'
 
-// One entry for the plain company pages; each HTML file names its page.
-const pages: Record<string, ComponentType> = {
-  about: AboutPage,
-  contact: ContactPage,
-  privacy: PrivacyPage,
-  terms: TermsPage,
-  journal: JournalPage,
-  press: PressPage,
-  experiments: ExperimentsPage,
+// The entry for every page except the homepage. These pages are plain HTML by the time they
+// reach the browser, so the only script they need is the menu's, and React waits until it opens.
+const root = document.getElementById('root')!
+
+if (import.meta.env.DEV) {
+  // the dev server has no prerendered HTML, so it draws the page here
+  void import('./dev-page.tsx').then((m) => m.renderPage(root))
+} else {
+  void import('./lib/menu.ts').then((m) => m.startMenu())
 }
 
-const root = document.getElementById('root')!
-const Page = pages[root.dataset.page ?? ''] ?? AboutPage
-
-mount(root, <Page />)
+if (root.dataset.page === 'colophon' || root.dataset.page === 'notFound') {
+  void import('./lib/consoleEasterEgg.ts').then((m) => m.printConsoleEasterEgg())
+}

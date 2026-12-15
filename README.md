@@ -31,9 +31,11 @@ The first builds this checkout and tests it; the second tests the live sites. Bo
 - `src/components/identity/Lockup.tsx`: the hanging a, the "Anwar." lockup and the "a." end mark.
 - `src/components/devices/Bezels.tsx`: Apple's Product Bezels around the live screens.
 - `src/styles/site.css`: shared design (header, footer, inner pages). `src/styles/home.css`: the homepage only, loaded by `src/main.tsx`. Tokens for light and dark are in `src/styles/theme.css`.
-- `src/content/`: company facts, the Newsroom entries (`journal.ts`) and links.
+- `src/content/`: company facts, the Newsroom entries (`journal.ts`) and links. Each entry has its own address, /journal/#date-title, and the build writes the newest 30 to /journal/feed.xml (`src/feed.ts`). If you reword a published title, keep its old address with `slug`.
 - `src/pages/`: About, Newsroom (at /journal/), Press, Contact, About this site (at /colophon/), Privacy, Terms and the 404 page. /now/ forwards to the Newsroom (`public/now/index.html`). Experiments (`src/pages/ExperimentsPage.tsx`) lists small pieces that aren't products; Doorsong's hosted copy is `public/experiments/doorsong/` (from the Doorsong repo, with no em dashes, company links and its own preview image).
-- `src/components/CommandPalette.tsx`: the Menu button and ⌘K navigation.
+- `src/components/CommandPalette.tsx`: the Menu button and ⌘K navigation. The homepage runs React; every other page is plain HTML with a small script (`src/lib/menu.ts`) that fetches React and the menu the first time it's opened. Anything interactive on those pages has to be started from `src/page-main.tsx`.
+- `src/styles/fonts.css`: the three typefaces, and the stand-ins matched to their widths so text doesn't move when they load.
+- `scripts/site-pages.mjs`: the list of pages in the sitemap. The build dates each one by its last commit, so add a new page here and leave the dates alone.
 - `public/og-image.png`: the card shown when a link to the site is shared.
 - `design/`: the design record, every homepage concept and the logo study. Not deployed.
 

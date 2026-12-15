@@ -1,10 +1,12 @@
-// Fills each built page's empty #root with its server-rendered HTML.
+// Fills each built page's empty #root with its server-rendered HTML, then writes the Newsroom's
+// RSS feed and the sitemap.
 import { readFileSync, writeFileSync, rmSync } from 'node:fs'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { join } from 'node:path'
+import { sitemap } from './sitemap.mjs'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
-const { render } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
+const { feed, render } = await import(pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href)
 
 const pages = {
   'index.html': 'home',
@@ -27,5 +29,8 @@ for (const [file, page] of Object.entries(pages)) {
   writeFileSync(path, filled)
 }
 
+writeFileSync(join(root, 'dist/journal/feed.xml'), feed())
+writeFileSync(join(root, 'dist/sitemap.xml'), sitemap(root))
+
 rmSync(join(root, 'dist-ssr'), { recursive: true, force: true })
-console.log(`Prerendered ${Object.keys(pages).length} pages`)
+console.log(`Prerendered ${Object.keys(pages).length} pages, the feed and the sitemap`)
