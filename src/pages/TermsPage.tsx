@@ -12,9 +12,10 @@ export function TermsPage() {
         <p className="font-mono" style={{ fontSize: 'var(--text-label)' }}>Effective November 1, 2026</p>
         <p>
           These terms cover your use of anwarcreativestudio.com, run by {company.legalName}, {company.entity} (&ldquo;we&rdquo;). Each of our
-          apps has its own terms, which apply when you use that app. For Corres, see{' '}
-          <a href="https://corres.app/terms/" target="_blank" rel="noreferrer">corres.app/terms</a>; for Artha,{' '}
-          <a href="https://arthaapp.com/terms" target="_blank" rel="noreferrer">arthaapp.com/terms</a>.
+          apps has its own terms, which apply when you use that app. For Artha, see{' '}
+          <a href="https://arthaapp.com/terms" target="_blank" rel="noreferrer">arthaapp.com/terms</a>; for Corres,{' '}
+          <a href="https://corres.app/terms/" target="_blank" rel="noreferrer">corres.app/terms</a>; for Jotfield,{' '}
+          <a href={`${import.meta.env.BASE_URL}jotfield/terms/`}>anwarcreativestudio.com/<wbr />jotfield/<wbr />terms</a>.
         </p>
 
         <h2>Using the site</h2>
@@ -25,7 +26,7 @@ export function TermsPage() {
 
         <h2>Names and marks</h2>
         <p>
-          Anwar Creative Studio, Artha, Corres and their logos and icons belong to {company.legalName}. The
+          Anwar Creative Studio, Artha, Corres, Jotfield, Tether and their logos and icons belong to {company.legalName}. The
           text, images and design of this site are ours unless credited otherwise. Apple, iPhone, iPad,
           Mac and Apple Watch are trademarks of Apple Inc. Other names belong to their owners.
         </p>

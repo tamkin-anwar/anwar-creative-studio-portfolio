@@ -19,6 +19,11 @@ const routes = [
     more: { label: 'Corres support and FAQ', href: 'https://corres.app/support/' },
   },
   {
+    title: 'Jotfield',
+    lines: [{ label: 'Help with the app or the beta, and privacy', email: links.email }],
+    more: { label: 'Jotfield help', href: `${import.meta.env.BASE_URL}jotfield/support/` },
+  },
+  {
     title: 'Everything else',
     lines: [{ label: 'Press, partnerships and general questions', email: links.email }],
   },
@@ -51,8 +56,8 @@ export function ContactPage() {
             </dl>
             {route.more ? (
               <p>
-                <a className="hit" href={route.more.href} target="_blank" rel="noreferrer">
-                  {route.more.label} ↗
+                <a className="hit" href={route.more.href} {...(route.more.href.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}>
+                  {route.more.label} {route.more.href.startsWith('http') ? '↗' : '→'}
                 </a>
               </p>
             ) : null}
@@ -61,9 +66,10 @@ export function ContactPage() {
 
         <h2>Try the betas</h2>
         <p>
-          Artha and Corres are both in beta on TestFlight, and anyone can join:{' '}
-          <a href={links.arthaBeta} target="_blank" rel="noreferrer">the Artha beta</a> and{' '}
-          <a href={links.corresBeta} target="_blank" rel="noreferrer">the Corres beta</a>. Artha is also free
+          Artha, Corres and Jotfield are all in beta on TestFlight, and anyone can join:{' '}
+          <a href={links.arthaBeta} target="_blank" rel="noreferrer">the Artha beta</a>,{' '}
+          <a href={links.corresBeta} target="_blank" rel="noreferrer">the Corres beta</a> and{' '}
+          <a href={links.jotfieldBeta} target="_blank" rel="noreferrer">the Jotfield beta</a>. Artha is also free
           on the web at <a href={links.artha} target="_blank" rel="noreferrer">arthaapp.com</a>.
         </p>
         <p>We don&rsquo;t take on client or agency work.</p>

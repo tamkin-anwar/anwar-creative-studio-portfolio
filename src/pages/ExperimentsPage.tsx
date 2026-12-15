@@ -46,8 +46,8 @@ export function ExperimentsPage() {
           </article>
         ))}
         <p>
-          Our products are <a href={`${BASE}#artha`}>Artha</a>, <a href={`${BASE}#corres`}>Corres</a> and{' '}
-          <a href={`${BASE}#more`}>Tether</a>.&nbsp;<EndMark />
+          Our products are <a href={`${BASE}#artha`}>Artha</a>, <a href={`${BASE}#corres`}>Corres</a>,{' '}
+          <a href={`${BASE}#jotfield`}>Jotfield</a> and <a href={`${BASE}#more`}>Tether</a>.&nbsp;<EndMark />
         </p>
       </div>
     </PageShell>

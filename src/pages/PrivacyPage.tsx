@@ -48,10 +48,13 @@ export function PrivacyPage() {
         <h2>Our apps</h2>
         <ul>
           <li>
+            Artha: <a href="https://arthaapp.com/privacy" target="_blank" rel="noreferrer">arthaapp.com/privacy</a>
+          </li>
+          <li>
             Corres: <a href="https://corres.app/privacy/" target="_blank" rel="noreferrer">corres.app/privacy</a>
           </li>
           <li>
-            Artha: <a href="https://arthaapp.com/privacy" target="_blank" rel="noreferrer">arthaapp.com/privacy</a>
+            Jotfield: <a href={`${import.meta.env.BASE_URL}jotfield/privacy/`}>anwarcreativestudio.com/<wbr />jotfield/<wbr />privacy</a>
           </li>
         </ul>
 

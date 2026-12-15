@@ -9,6 +9,14 @@ export type JournalEntry = {
 
 export const journal: JournalEntry[] = [
   {
+    date: '2026-12-15',
+    product: 'Jotfield',
+    title: 'Jotfield is in beta',
+    body:
+      'Jotfield is now in beta on TestFlight for iPhone, iPad, Mac and Apple Watch, and anyone can join. Everything is free during the beta, sync and sharing included.',
+    link: { label: 'Join the beta', href: 'https://testflight.apple.com/join/ZwEux9Pd' },
+  },
+  {
     date: '2026-12-14',
     product: 'Jotfield',
     title: 'A first look at Jotfield',

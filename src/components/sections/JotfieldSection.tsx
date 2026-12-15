@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { IPhoneBezel } from '../devices/Bezels'
 import { links } from '../../content/links'
+import { Fn } from './Footnotes'
 
 const BASE = import.meta.env.BASE_URL
 
-// Jotfield isn't out yet, so it gets its own section below the two flagships
+// Jotfield is still in beta, so it gets its own section below the two flagships
 // rather than a card beside them. The phone is drawn in Jotfield's own design
 // system (paper, New York, one vermilion point) from its App Store shots, with
 // sample notes. The circles work: tap one and the line leaves the list, as in
@@ -72,13 +73,13 @@ export function JotfieldSection() {
       <div className="intro">
         <div>
           <div className="appname"><img src={`${BASE}press/jotfield-icon.png`} alt="" loading="lazy" decoding="async" /><span><b id="jotfield-title">Jotfield</b><small>Notes that know what&rsquo;s still open.</small></span></div>
-          <p className="soon">Coming soon</p>
+          <p className="soon">In beta</p>
           <h2 className="h2">The notes you meant to come back to.</h2>
           <p className="lead">Jotfield reads your notes on your device for the lines that are still open: something you said you&rsquo;d do, a question you haven&rsquo;t answered, someone you&rsquo;re waiting on. It opens on that short list, in your own words, with the reason each one is there.</p>
         </div>
         <div>
           <ul className="ticks"><li>Read on your device, with no cloud AI, and synced end-to-end encrypted</li><li>Checklists, links between notes, photos, and recordings written out as you speak</li><li>iPhone, iPhone Duo, iPad, Mac and Apple Watch, in seven languages</li></ul>
-          <p className="soon-meta">Coming soon to iPhone, iPad, Mac and Apple Watch, and in beta now.</p>
+          <p className="soon-meta">In beta on TestFlight<Fn n={[1, 4]} />, free while it is, and on its way to the App Store.</p>
           <div className="links"><a className="tlink" href={links.jotfieldBeta}>Join the beta &rarr;</a><a className="tlink" href={`${BASE}jotfield/support/`}>Help &rarr;</a></div>
         </div>
       </div>
@@ -129,7 +130,7 @@ export function JotfieldSection() {
           <ol className="jpoints">
             <li><b>It notices</b><span>Promises, questions, decisions and the people you&rsquo;re waiting on, found in what you already write. Nothing to file or tag.</span></li>
             <li><b>It says why</b><span>Every line keeps its reason and how long it has been open. &ldquo;By Thursday&rdquo; becomes a date, and &ldquo;waiting on Dana&rdquo; puts it with Dana.</span></li>
-            <li><b>It stays quiet</b><span>Tick it, cross it out or write &ldquo;done&rdquo;, and it leaves the list. No badges, no red, and every change can be undone.</span></li>
+            <li><b>It stays quiet</b><span>Tick it, cross it out or write &ldquo;done&rdquo;, and it leaves the list. There are no badges or red dots, and every change can be undone.</span></li>
           </ol>
           <p className="jtry">Tap a circle on the phone to try it.</p>
         </div>

@@ -33,9 +33,10 @@ export function AboutPage() {
         </p>
 
         <p>
-          Next is <strong>Jotfield</strong>, a notes app that reads your notes on your device for what&rsquo;s
+          Our newest app is <strong>Jotfield</strong>, a notes app that reads your notes on your device for what&rsquo;s
           still open: something you said you&rsquo;d do, a question you haven&rsquo;t answered, someone you&rsquo;re
-          waiting on. It&rsquo;s coming soon to iPhone, iPad, Mac and Apple Watch.{' '}
+          waiting on. It&rsquo;s in beta on TestFlight for iPhone, iPad, Mac and Apple Watch, on its way to the App
+          Store.{' '}
           <a href={`${import.meta.env.BASE_URL}#jotfield`}>A first look</a>
         </p>
         <p>

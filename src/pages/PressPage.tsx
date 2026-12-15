@@ -13,7 +13,7 @@ export function PressPage() {
           Press kit.
         </h1>
         <p>
-          Everything you need to write about Anwar Creative Studio, Artha or Corres. Use any of it freely
+          Everything you need to write about Anwar Creative Studio, Artha, Corres or Jotfield. Use any of it freely
           in coverage. For anything else, including interviews or beta access for review, write to{' '}
           <a href={`mailto:${links.email}?subject=Press`}>{links.email}</a>.
         </p>
@@ -115,7 +115,7 @@ export function PressPage() {
             <strong>Notes that know what&rsquo;s still open.</strong> Jotfield reads your notes on your device for
             the lines you meant to come back to, like something you said you&rsquo;d do, a question you haven&rsquo;t
             answered or someone you&rsquo;re waiting on, and opens on that list, in your own words, with the reason
-            each one is there. There&rsquo;s no cloud AI, and sync is end-to-end encrypted. Coming soon to iPhone,
+            each one is there. There&rsquo;s no cloud AI, and sync is end-to-end encrypted. In beta on TestFlight for iPhone,
             iPhone Duo, iPad, Mac and Apple Watch, in seven languages.{' '}
             <a href={`${BASE}#jotfield`}>A first look</a>
           </p>
