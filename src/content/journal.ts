@@ -21,6 +21,14 @@ export const entryId = (entry: Pick<JournalEntry, 'date' | 'title' | 'slug'>) =>
 
 export const journal: JournalEntry[] = [
   {
+    date: '2026-12-16',
+    product: 'Jotfield',
+    title: 'Jotfield 1.1: ready before you meet',
+    body:
+      'Jotfield 1.1 is in beta on iPhone, iPad and Mac. Turn on Before You Meet, and when someone on your calendar today or tomorrow has something open with you, it moves to the top of the list, under that meeting. Give Jotfield a ticket or a booking, as text, a screenshot or a PDF, and it puts the time, place and code at the top of a note and offers to add it to your calendar. Search now finds words inside your photos and PDFs. Hold a line that names someone to write them a short follow-up, which you send yourself. Your calendar, photos and files are read on your device.',
+    link: { label: 'Join the beta', href: 'https://testflight.apple.com/join/ZwEux9Pd' },
+  },
+  {
     date: '2026-12-15',
     product: 'Jotfield',
     title: 'Jotfield is in beta',

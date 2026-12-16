@@ -131,6 +131,7 @@ export function JotfieldSection() {
             <li><b>It notices</b><span>Promises, questions, decisions and the people you&rsquo;re waiting on, found in what you already write. Nothing to file or tag.</span></li>
             <li><b>It says why</b><span>Every line keeps its reason and how long it has been open. &ldquo;By Thursday&rdquo; becomes a date, and &ldquo;waiting on Dana&rdquo; puts it with Dana.</span></li>
             <li><b>It stays quiet</b><span>Tick it, cross it out or write &ldquo;done&rdquo;, and it leaves the list. There are no badges or red dots, and every change can be undone.</span></li>
+            <li><b>It&rsquo;s ready before you meet</b><span>When someone on your calendar has something open with you, it moves to the top, under that meeting. You turn this on yourself, and your calendar is read on your device.</span></li>
           </ol>
           <p className="jtry">Tap a circle on the phone to try it.</p>
         </div>
